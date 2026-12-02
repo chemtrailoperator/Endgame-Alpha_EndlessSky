@@ -3,7 +3,7 @@
 ![Downloads](https://img.shields.io/github/downloads/chemtrailoperator/Endgame-Alpha_EndlessSky/total)
 
 
-Note: This plugin is still very much a work in progress, so I wouldn't necessarily recommend it yet if you are looking for just gameplay. If you are familiar with game saves (and how to revert changes), go ahead. If you don't want things messed up, star the repo and come back in a month or two.
+Note: This plugin is still very much a work in progress, so I wouldn't necessarily recommend it yet if you are looking for just gameplay. If you are familiar with game saves (and how to revert changes), go ahead. If you don't want things messed up, star the repo and come back in a month or two. If you've come back in a month or two and it still isn't done, please reread the preceding message.
 
 Feel free to contribute or point out errors and bugs in the issues section of this repo. A bunch of major additions and changes are coming, the entire story is plotted out, and v1.0 will be released soon.
 
