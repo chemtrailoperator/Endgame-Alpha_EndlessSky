@@ -27,7 +27,7 @@ mission `Endgame Alpha 6.1.1`
 	on offer
 		conversation
 			`The buildup of forces never stopped on Sabik, with a massive Republic and Free Worlds fleet now waiting on the surface. You check in to 33rd command, and are met by a lower ranking staff officer.`
-			`	"Good day, Captain <last>," He begins, "We have been informed that several other Combat Groups are ready to deploy and waiting for us to complete preparations. We are esentially ready, but waiting for a contingent from Zubeneschamali. Please attach to that fleet and fly with them."`
+			`	"Good day, Captain <last>," He begins, "We have been informed that several other Combat Groups are ready to deploy and waiting for us to complete preparations. We are essentially ready, but waiting for a contingent from Zubeneschamali. Please attach to that fleet and fly with them."`
 				accept
 	on complete
 		event "EA 6.1.1 Timer"
