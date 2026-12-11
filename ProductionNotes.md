@@ -58,7 +58,7 @@ Added Systems:
 	Aurora
 
 Trashed Systems and Planets:
-	Deep (Remove 50% of lights)
+	Deep (Remove 50% of lights) 										 Theres no lights - LA
 	Clink (Pock-mark with nuclear craters.)
 	Lichen (Brown blotches and lines across green surface)
 	Solace (Remove 50% of lights)
@@ -111,6 +111,7 @@ Battle groups are Free Worlds commanded
 	9th Battle Group: Republic and Free Worlds mixed pushing from Rastaban
 	12th Battle Group: Syndicate, Independent, and Republic elements used to stabilize, brought up from various locations
 	31st Support Group: Predominantly Syndicate ships with some Navy used for logistics between the North and combat areas.
+	4th Support Group: Conglomerate, many merchant and independent, evacuating and refugee logistics.
 	
 	
 

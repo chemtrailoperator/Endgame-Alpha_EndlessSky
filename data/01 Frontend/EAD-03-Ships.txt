@@ -1985,9 +1985,10 @@ ship `Stealth Gunboat` `Stealth Gunboat (Jump)`
 		"X3700 Ion Thruster"
 
 ship "Enforcement Drone"
-	sprite "ship/enforcement drone"
-		"frame rate" 200
-	thumbnail "thumbnail/combat drone"
+	sprite "ship/enforcementdrone/enforcement drone"
+		"frame rate" 10
+	thumbnail "thumbnail/enforcementdrone/enforcement drone"
+		"frame rate" 10
 	"administrative cost" 0
 	attributes
 		category "Drone"
@@ -2025,6 +2026,279 @@ ship "Enforcement Drone"
 	description "Like their progenitor, enforcement drones are pilotless attack ships newly deployed by the Republic Navy. They carry out an important role in system security, capable of both scanning ships and of attacking them. This little drone packs quite a punch for its size, mounting a Heavy Laser within a stronger hull."
 	description "	Drones do not come equipped with a hyperdrive. You cannot carry a drone unless you have a ship in your fleet with a drone bay."
 
+ship "Utility Hauler"
+	sprite "ship/utility hauler i"
+	thumbnail "thumbnail/nest"
+	"administrative cost" 2
+	attributes
+		category "Utility"
+		"cost" 2200000
+		"shields" 2500
+		"hull" 3700
+		"required crew" 3
+		"bunks" 11
+		"mass" 510
+		"drag" 9.8
+		"heat dissipation" .48
+		"fuel capacity" 500
+		"cargo space" 90
+		"outfit space" 390
+		"weapon capacity" 140
+		"engine capacity" 80
+		weapon
+			"blast radius" 60
+			"shield damage" 600
+			"hull damage" 300
+			"hit force" 900
+	outfits
+		"Meteor Missile Launcher" 2
+		"Meteor Missile" 60
+		"Quad Blaster Turret" 2
+		"Heavy Anti-Missile Turret" 2
+		
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator" 2
+		"Large Radar Jammer"
+		"Laser Rifle" 2
+		
+		"Greyhound Plasma Thruster"
+		"Impala Plasma Steering"
+		"Hyperdrive"
+		
+	engine -45 122.5
+	engine 45 122.5
+	gun -14.5 -92.5
+	gun 14.5 -92.5
+	turret -21.5 -48 "Quad Blaster Turret"
+	turret 21.5 -48 "Heavy Anti-Missile Turret"
+	turret -18.5 78.5 "Heavy Anti-Missile Turret"
+	turret 18.5 78.5 "Quad Blaster Turret"
+	bay "Drone" -40 12 under
+		"launch effect" "human external"
+	bay "Drone" 40 12 under
+		"launch effect" "human external"
+	leak "leak" 60 50
+	leak "flame" 40 80
+	leak "big leak" 80 30
+	explode "tiny explosion" 20
+	explode "small explosion" 35
+	explode "medium explosion" 20
+	explode "large explosion" 5
+	"final explode" "final explosion medium"
+	description `The Nest performed well as a carrier, and the Hauler was very popular as a freighter, so an in-between was developed to satisfy customers that wanted extra protection without losing much of their merchant capabilities. The Utility Hauler, technically a Hauler I: Type D, carries just one of Southbound's modified freight pods with further modifications to allow drones to be carried instead of fighters. While the pod is technically descended from the variant used on the Type F series, the absence of needed crew passageways, extra support, and extra maintenance systems make the pod more like the original freight system. Thus, it can haul more cargo than its finch-wielding counterpart, but you won't be fitting a dozen people in it.`
+
+ship "Utility Hauler II"
+	sprite "ship/utility hauler ii"
+	thumbnail "thumbnail/roost"
+	"administrative cost" 2
+	attributes
+		category "Utility"
+		"cost" 2790000
+		"shields" 2900
+		"hull" 5200
+		"required crew" 4
+		"bunks" 11
+		"mass" 680
+		"drag" 10.7
+		"heat dissipation" .48
+		"fuel capacity" 600
+		"cargo space" 190
+		"outfit space" 450
+		"weapon capacity" 140
+		"engine capacity" 80
+		weapon
+			"blast radius" 80
+			"shield damage" 800
+			"hull damage" 400
+			"hit force" 1200
+	outfits
+		"Meteor Missile Launcher" 2
+		"Meteor Missile" 60
+		"Quad Blaster Turret" 2
+		"Heavy Anti-Missile Turret" 2
+		
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D41-HY Shield Generator" 4
+		"Large Radar Jammer"
+		"Tactical Scanner"
+		"Laser Rifle" 2
+		
+		"Greyhound Plasma Thruster"
+		"Impala Plasma Steering"
+		"Hyperdrive"
+		
+	engine -45 159.5
+	engine 45 159.5
+	gun -14.5 -129.5
+	gun 14.5 -129.5
+	turret -21.5 -84.5 "Quad Blaster Turret"
+	turret 21.5 -84.5 "Heavy Anti-Missile Turret"
+	turret -18.5 115.5 "Heavy Anti-Missile Turret"
+	turret 18.5 115.5 "Quad Blaster Turret"
+	bay "Drone" -40 -24 under
+		"launch effect" "human external"
+	bay "Drone" 40 -24 under
+		"launch effect" "human external"
+	bay "Drone" -40 50 under
+		"launch effect" "human external"
+	bay "Drone" 40 50 under
+		"launch effect" "human external"
+	leak "leak" 50 50
+	leak "flame" 40 80
+	leak "big leak" 80 30
+	explode "tiny explosion" 10
+	explode "small explosion" 25
+	explode "medium explosion" 30
+	explode "large explosion" 15
+	"final explode" "final explosion medium"
+	description `The drone-carrying containers descended from the Type F series have found more use on the Hauler II: Type D. It is just another container added in between the cockpit and engine block.`
+
+ship "Utility Hauler III"
+	sprite "ship/utility hauler iii"
+	thumbnail "thumbnail/skein"
+	"administrative cost" 3
+	attributes
+		category "Utility"
+		licenses
+			"Militia"
+		"cost" 3200000
+		"shields" 3300
+		"hull" 6700
+		"required crew" 5
+		"bunks" 11
+		"mass" 850
+		"drag" 11.6
+		"heat dissipation" .51
+		"fuel capacity" 700
+		"cargo space" 280
+		"outfit space" 500
+		"weapon capacity" 140
+		"engine capacity" 80
+		weapon
+			"blast radius" 100
+			"shield damage" 1000
+			"hull damage" 500
+			"hit force" 1500
+	outfits
+		"Meteor Missile Pod" 2
+		"Meteor Missile" 29
+		"Meteor Missile Box"
+		"Quad Blaster Turret" 2
+		"Heavy Anti-Missile Turret"
+		"Anti-Missile Turret"
+		
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D67-TM Shield Generator" 4
+		"Tactical Scanner"
+		"Laser Rifle" 4
+		
+		"Greyhound Plasma Thruster"
+		"Impala Plasma Steering"
+		"Capybara Reverse Thruster"
+		"Hyperdrive"
+
+	engine -45 196.5
+	engine 45 196.5
+	gun -14.5 -166.5
+	gun 14.5 -166.5
+	turret -21.5 -122 "Quad Blaster Turret"
+	turret 21.5 -122 "Heavy Anti-Missile Turret"
+	turret -18.5 152.5 "Anti-Missile Turret"
+	turret 18.5 152.5 "Quad Blaster Turret"
+	bay "Drone" -40 -61 under
+		"launch effect" "human external"
+	bay "Drone" 40 -61 under
+		"launch effect" "human external"
+	bay "Drone" -40 14 under
+		"launch effect" "human external"
+	bay "Drone" 40 14 under
+		"launch effect" "human external"
+	bay "Drone" -40 88 under
+		"launch effect" "human external"
+	bay "Drone" 40 88 under
+		"launch effect" "human external"
+	leak "leak" 50 50
+	leak "flame" 40 80
+	leak "big leak" 70 30
+	explode "small explosion" 15
+	explode "medium explosion" 30
+	explode "large explosion" 20
+	explode "huge explosion" 5
+	"final explode" "final explosion large"
+	description `Manufacturing a Type D variant of the Hauler III was the obvious choice for Southbound Shipyards. As with the largest of the F series, the Free Worlds government has asked that it be restricted to approved buyers.`
+
+ship "Multipurpose Hauler"
+	sprite "ship/multipurpose hauler"
+	thumbnail "thumbnail/skein"
+	"administrative cost" 3
+	attributes
+		category "Utility"
+		"cost" 3600000
+		"shields" 3300
+		"hull" 6700
+		"required crew" 9
+		"bunks" 18
+		"mass" 850
+		"drag" 11.6
+		"heat dissipation" .51
+		"fuel capacity" 700
+		"cargo space" 260
+		"outfit space" 500
+		"weapon capacity" 140
+		"engine capacity" 80
+		weapon
+			"blast radius" 100
+			"shield damage" 1000
+			"hull damage" 500
+			"hit force" 1500
+	outfits
+		"Meteor Missile Pod" 2
+		"Meteor Missile" 29
+		"Meteor Missile Box"
+		"Quad Blaster Turret" 2
+		"Heavy Anti-Missile Turret"
+		"Anti-Missile Turret"
+		
+		"S3 Thermionic"
+		"LP072a Battery Pack"
+		"D67-TM Shield Generator" 4
+		"Tactical Scanner"
+		"Laser Rifle" 4
+		
+		"Greyhound Plasma Thruster"
+		"Impala Plasma Steering"
+		"Capybara Reverse Thruster"
+		"Hyperdrive"
+
+	engine -45 196.5
+	engine 45 196.5
+	gun -14.5 -166.5
+	gun 14.5 -166.5
+	turret -21.5 -122 "Quad Blaster Turret"
+	turret 21.5 -122 "Heavy Anti-Missile Turret"
+	turret -18.5 152.5 "Anti-Missile Turret"
+	turret 18.5 152.5 "Quad Blaster Turret"
+	bay "Drone" -40 -61 under
+		"launch effect" "human external"
+	bay "Drone" 40 -61 under
+		"launch effect" "human external"
+	bay "Fighter" -47 88 under
+		"launch effect" "human external"
+	bay "Fighter" 47 88 under
+		"launch effect" "human external"
+	leak "leak" 50 50
+	leak "flame" 40 80
+	leak "big leak" 70 30
+	explode "small explosion" 15
+	explode "medium explosion" 30
+	explode "large explosion" 20
+	explode "huge explosion" 5
+	"final explode" "final explosion large"
+	description `At the request of captains that were not already satisfied by their large selection of Hauler variants, Southbound produced this ship, carrying all three of their major pod systems, drone, fighter, and cargo. The integration required to merge the systems results in a higher cost, but otherwise, the ship is what it appears to be. Unlike the other large ship-carrying hauler variants, this version is available to the general public.`
+
 # \close
 
 #Items for testing, remove before publishing
@@ -2060,6 +2334,10 @@ shipyard "FW tester"
 	"Roost"
 	"Skein"
 	"Kestrel"
+	"Utility Hauler"
+	"Utility Hauler II"
+	"Utility Hauler III"
+	"Multipurpose Hauler"
 
 planet "New Boston"
 	add shipyard "EAshiptester"

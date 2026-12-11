@@ -200,7 +200,36 @@ government "33rd Combat Group"
 	"hostile disabled hail" "hostile disabled"
 	"ship bribe rejection hail" "ship bribe rejection navy"
 	
-government "9th Combat Group"
+government "4th Support Group"
+	swizzle 5
+	color "endgame alpha: republic martial law"
+	"crew attack" 1.5
+	"crew defense" 2.5
+	
+	"player reputation" 2000
+	"attitude toward"
+		"Alpha" -1
+		"EA Alpha Faction I" -2
+		"EA Alpha Faction II" -2
+		"EA Alpha Faction III" -2
+		"Bounty" -.3
+		"Bounty (Disguised)" -.3
+		"Merchant" .25
+		"Militia" .1
+		"Pirate" 1
+		"Navy Intelligence" 1
+		"Navy (Oathkeeper)" 1
+		"Neutral" .1
+		"12th Combat Group" 1000
+		"33rd Combat Group" 1000
+		"17th Combat Group" 1000
+	"friendly hail" "friendly navy"
+	"friendly disabled hail" "friendly disabled"
+	"hostile hail" "hostile navy"
+	"hostile disabled hail" "hostile disabled"
+	"ship bribe rejection hail" "ship bribe rejection navy"
+	
+government "12th Combat Group"
 	swizzle 15
 	color "endgame alpha: republic martial law"
 	"crew attack" 1.5
@@ -220,7 +249,7 @@ government "9th Combat Group"
 		"Navy Intelligence" 1
 		"Navy (Oathkeeper)" 1
 		"Neutral" .1
-		"12th Combat Group" 1000
+		"9th Combat Group" 1000
 		"33rd Combat Group" 1000
 		"17th Combat Group" 1000
 	"friendly hail" "friendly navy"
@@ -228,7 +257,7 @@ government "9th Combat Group"
 	"hostile hail" "hostile navy"
 	"hostile disabled hail" "hostile disabled"
 	"ship bribe rejection hail" "ship bribe rejection navy"
-	
+
 government "12th Combat Group"
 	swizzle 15
 	color "endgame alpha: republic martial law"
