@@ -4,8 +4,8 @@
 # Epilogue missions carry standard serialization, with the prefix P
 # Mechanics missions that power the backend such as npc fleets have the prefix M
 # Patches for previous versions carry the prefix X
-# The P prefix comes before M or x
-# Jobs will eventually be serialized with prefix J
+# The P prefix comes before M or X
+# Jobs will eventually be serialized with prefix J, while retaining plain language to aid viewing and editing.
 
 #Other stuff in here is testing stuff to be removed.
 # Base frontline system fleet activity:

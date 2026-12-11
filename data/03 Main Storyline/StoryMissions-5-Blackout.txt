@@ -31,6 +31,7 @@ mission "Endgame Alpha 5.1.1"
 				accept
 	on enter "Sheratan"
 		event "EA Reveal Keyhole"
+	
 		
 # 5.1.2 Travel from headquarters with access codes to secret system \fold
 mission "Endgame Alpha 5.1.2"

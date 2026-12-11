@@ -1,6 +1,6 @@
 Credits:
 	Thanks
-		loymdayddaud/thegiraffe3
+		loymdayddaud/thegiraffe3 for spellcheck action
 
 Production Notes
 Delete before publishing
@@ -111,7 +111,7 @@ Battle groups are Free Worlds commanded
 	9th Battle Group: Republic and Free Worlds mixed pushing from Rastaban
 	12th Battle Group: Syndicate, Independent, and Republic elements used to stabilize, brought up from various locations
 	31st Support Group: Predominantly Syndicate ships with some Navy used for logistics between the North and combat areas.
-	4th Support Group: Conglomerate, many merchant and independent, evacuating and refugee logistics.
+	4th Support Group: Conglomerate, many merchant and independent, evacuation and refugee logistics.
 	
 	
 
