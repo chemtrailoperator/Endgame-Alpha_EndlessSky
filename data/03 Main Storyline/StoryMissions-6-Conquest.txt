@@ -1,4 +1,4 @@
-
+5.'-*bNnh*5555**/
 # Storyline, Missions, and Content Copyright (c) 2026 by ChemtrailOperator
 # Missions and Content Copyright (c) 2026 by Living_Adblocker
 #
@@ -39,6 +39,7 @@ mission `Endgame Alpha 6.1.1`
 # 6.1.2 Attack Kornephoros \fold
 mission `Endgame Alpha 6.1.2`
 	landing
+	clearance
 	name `Attack Kornephoros`
 	description `Attack the Kornephoros system and secure it, in conjunction with the 17th Combat Group.`
 	source Zug
@@ -134,15 +135,25 @@ mission `Endgame Alpha 6.1.2`
 	npc disable
 		government "Alpha"
 		personality vindictive ramming marked staying
-		fleet "Large CCOR Alpha"
-		fleet "Large Independent Alpha"
+		fleet "Large CCOR Alpha" 3
+		fleet "Large Independent Alpha" 3
 		fleet "Large FW Alpha"
 		fleet "Pirate Raid Alpha" 8
 		system Kornephoros
 		on disable
 			dialog `All the Alpha ships in the system have been disabled. It is now safe to land on Clink.`
 # 6.1.3 Spend time in upper atmosphere to help clean things up, shooting stuff. Republic comes in and uses nuclear weapons to destroy a major group, detonates in several other locations to ensure no survivors. They got report that the survivors on Deep reported that the mining corporation was massacred anyway. (EA Conquest Kornephoros) \fold
-
+mission `Endgame Alpha 6.1.3`
+	clearance
+	landing
+	name `Move to Deep`
+	description `Transfer to Deep for briefings and planning.`
+	source Clink
+	destination Deep
+	to offer
+		has "Endgame Alpha 6.1.2: done"
+	on offer
+		event "EA Conquest Kornephoros"
 # 6.1.4 After liberating Kornephoros, land on Deep (add flavor of very messy, generally f*cked up planet) to start setting up a FOB, told that Republic will not use Nuclear weapons except on assured Alpha-only targets, not on inhabited areas. (mention replacing New Argentina for tactical command, need short hyperjump distance for couriers since relays no longer work anyway.) You are assigned to a 17th Battle Group consisting of a mix of Republic, Free Worlds, and a few independent ships. \fold
 
 # \close

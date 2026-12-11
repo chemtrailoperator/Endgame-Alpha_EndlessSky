@@ -2177,8 +2177,23 @@ event "EA Battlezone Kornephoros"
 		remove fleet "Small Southern Pirates"
 		remove fleet "Large Southern Pirates"
 
-# System Conquest Retake \fold
-
+# System Conquest Retaken, Alphas Active \fold
+event "EA Conquest Kornephoros"
+	system Kornephoros
+		government "33rd Battle Group"
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	planet Deep
+		clear "tribute: Deep"
+		government "33rd Battle Group"
+		attributes "martial law" "post-alpha"
+		add description `Deep is currently under martial law. Some services and jobs may be unavailable.`
+	planet Clink
 # System Back-To-Normal \fold
 
 
