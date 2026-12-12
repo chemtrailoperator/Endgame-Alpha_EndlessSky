@@ -2086,7 +2086,7 @@ ship "Utility Hauler"
 	explode "medium explosion" 20
 	explode "large explosion" 5
 	"final explode" "final explosion medium"
-	description `The Nest performed well as a carrier, and the Hauler was very popular as a freighter, so an in-between was developed to satisfy customers that wanted extra protection without losing much of their merchant capabilities. The Utility Hauler, technically a Hauler I: Type D, carries just one of Southbound's modified freight pods with further modifications to allow drones to be carried instead of fighters. While the pod is technically descended from the variant used on the Type F series, the absence of needed crew passageways, extra support, and extra maintenance systems make the pod more like the original freight system. Thus, it can haul more cargo than its finch-wielding counterpart, but you won't be fitting a dozen people in it.`
+	description `The Nest performed well as a carrier, and the Hauler was very popular as a freighter, so an in-between was developed to satisfy customers that wanted extra protection without losing much of their merchant capabilities. The Utility Hauler, technically a Hauler I: Type D, carries just one of Southbound's modified freight pods beautified with further modifications to allow drones to be carried instead of fighters. While the pod is technically descended from the variant used on the Type F series, the absence of needed crew passageways, extra support, and extra maintenance systems make the pod more like the original freight system. Thus, it can haul more cargo than its finch-wielding counterpart, but you won't be fitting a dozen people in it.`
 
 ship "Utility Hauler II"
 	sprite "ship/utility hauler ii"
