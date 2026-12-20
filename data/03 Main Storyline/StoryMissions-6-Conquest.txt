@@ -181,8 +181,8 @@ mission `Endgame Alpha 6.1.3`
 	
 # \close
 # 6.2 Choose whether to go for Sargas or Aldhibain first, conquest Aldhibain, Sargas, Dschubba, and Atria \fold
-
-mission `Endgame Alpha M6.2`
+# Note: for all 6.2 missions, add some way in each mission to say no, if you leave at any point, you just end the rest of the storyline. Make it interesting.
+mission `Endgame Alpha M6.2.1`
 	landing
 	invisible
 	source Deep
@@ -192,6 +192,30 @@ mission `Endgame Alpha M6.2`
 		or
 			has "EA Run 6.2A"
 			has "EA Run 6.2B"
+	npc
+		government "17th Combat Group"
+		personality escort heroic unconstrained
+		names "republic capital"
+		fighters
+			names "republic fighter"
+		ship "Carrier" 3
+		ship "Cruiser" 2
+		ship "Frigate" 2
+		ship "Gunboat" 3
+		ship "Rainmaker" 2
+		ship "Lance" 18
+		ship "Combat Drone" 32
+		on destroy
+			set "EA M6.2 Lost Entire Combat Group"
+
+mission `Endgame Alpha M6.2.2`
+	landing
+	invisible
+	source Sundrinker
+	to complete
+		never
+	to offer
+		has "EA Run 6.2A.3: done"
 	npc
 		government "17th Combat Group"
 		personality escort heroic unconstrained
@@ -237,18 +261,21 @@ mission `Endgame Alpha 6.2A.1`
 	
 	npc destroy
 		government "Alpha"
-		personality vindictive ramming daring target
+		personality vindictive ramming daring target staying
 		fleet "Large Syndicate Alpha" 3
 		fleet "Large Southern Pirates Alpha" 4
 		fleet "Large Independent Alpha" 3
 		fleet "Large CCOR Alpha" 2
 		on destroy
 			dialog `All Alpha assets in this system have been destroyed. It is safe to land on Glaze`
+		system Aldhibain
 	npc
 		government "17th Combat Group"
 		personality heroic launching
-		fleet "Large Republic" 8
-		fleet "Small Republic" 4
+		fleet "Large Republic" 4
+		fleet "Small Republic" 3
+		fleet "Large Militia" 4
+		fleet "Small Militia" 2
 		on destroy
 			dialog `The 17th Combat Group has been destroyed!`
 			set "EA 6.2A.1 17th Destroyed"
@@ -256,17 +283,150 @@ mission `Endgame Alpha 6.2A.1`
 # 6.2A.2 Take off and jump towards Dschubba, informed that Rastaban and Girtab fleets are unable to assist because of having to keep Sargas secure. (not much fighting here, planet is mostly intact for some reason. During Genome missions side plot, explain that the Sundrinker monks had discovered a neurotoxin that worked against Alphas, and had been sabotaging efforts to occupy the planet.)
 mission `Endgame Alpha 6.2A.2`
 	priority
+	clearance
 	source Glaze
 	destination Sundrinker
-	
+	name `Liberate Sundrinker`
+	description `Jump with your unit to Sundrinker and the Dschubba system to defeat the residing Alpha force.`
+	deadline 3
+	to offer
+		has "Endgame Alpha 6.2A.1: done"
+	on offer
+		event "EA Battlezone Dschubba"
+		conversation
+			`Go and fight in Dschubba. // Add that scouts reported not much activity, so only you and one other unit are going to Dschubba while the rest of the 17th refits and gets ready to take over for you. You only have three days because you have to do strike quickly while some units and ships are offline.`
+				accept
+	on enter Dschubba
+		dialog `While there is an Alpha presence here, there is not nearly as much as you have seen in the last two systems, and the activity in this system does not seem to be focused around its planet.`
+	npc destroy
+		government Alpha
+		personality daring vindictive target staying
+		fleet "Large Syndicate Alpha" 2
+		fleet "Large Southern Pirates Alpha" 2
+		on destroy
+			dialog `All the Alpha ships in this system have been destroyed, it is now safe to land on Sundrinker.`
+		system Dschubba
+	on visit
+		dialog `Take off and take part in the battle happening above this planet!`
+	npc
+		government "17th Combat Group"
+		personality heroic launching
+		fleet "Large Republic" 1
+		fleet "Small Republic" 1
+		fleet "Large Militia" 2
+		on destroy
+			dialog `The unit accompanying yours in the battle for Sundrinker has been destroyed!`
+			set "EA 6.2A.2 Acc Unit Destroyed"
+	on complete
+		payment 4000000
+		event "EA 6.2A.2 Break Timer" 7
+		event "EA Conquest Dschubba"
+		fail "Endgame Alpha M6.2.1"
+		conversation
+			`You get a combat bonus to refit before pushing to Atria in 7 days, or whenever you are ready. Your unit will refit and get swapped around by the time you get back.`
 
-# 6.2A.3 Jump towards Atria to battle there, planet is scorched, a bunch of the villages are destroyed, but the planet is retaken. Rastaban line manages to push through to help. 
+# 6.2A.3 Intelligence patrol duty in occupied systems, take to Rastaban line as well as back to Sundrinker when ready.
+mission `Endgame Alpha 6.2A.3`
+	landing
+	clearance
+	source Sundrinker
+	destination Sundrinker
+	stopover Dancer
+	waypoint Atria
+	waypoint Lesath
+	name `Intelligence Patrol`
+	description `Travel to the Atria and Lesath systems to record Alpha fleet levels and behavior, and then carry the information to the 9th Combat Group on Dancer in the Rastaban system.`
+	to offer
+		has "Endgame Alpha 6.2A.2: done"
+		has "event: EA 6.2A.2 Break Timer"
+	on offer
+		conversation
+			`//Your combat group is still taking time to refit. In the meantime, jump through Atria and Lesath to collect intelligence reports. Carry those reports to Dancer for the 9th Combat Group to use as well. When youa re finished there, come back to Sundrinker. The 9th combat group will use those reports to assist in any way they can as they are ready to begin assault. (Maybe make it that there last request is up to date intelligence before they pull the trigger.)`
+				accept
+	on enter Atria
+		dialog `The Atria system does not appear to have a standing garrison, like Kornephoros.`
+	on enter Lesath
+		dialog `The Lesath system is teeming with Alpha warships, apparently ready and waiting for an attack. It is best youg et out of here quickly.`
+	on stopover
+		conversation
+			`Like every other planet under martial law, civilian activity in the spaceport is heavily restricted to the bare necessities. At least that makes it easier to find who you need to, and within less than hour you have delivered the intelligence reports to CG9 headquarters and are ready to depart for Sundrinker.`
+	on complete
+		conversation
+			`Checking the information system on landing at Sundrinker reveals your unit has refitted and will go back under your direct command as soon as you are marked as on-world. It also states orders are waiting in the Spaceport.`
+	npc
+		government Alpha
+		personality daring vindictive staying
+		fleet "Large Syndicate Alpha" 3
+		fleet "Large Southern Pirates Alpha" 2
+		system Lesath
 
-# 6.2A.4 semi-coordinated Alpha fleet cuts off Rastaban again and you have to fight it out in Lesath. Fleet of Independent ships from Shaula arrive to assist. Push to Sargas
+# 6.2A.4 Jump towards Atria to battle there, planet is scorched, a bunch of the villages are destroyed, but the planet is retaken. Rastaban line manages to push through to help. 
+mission `Endgame Alpha 6.2A.4`
+	priority
+	clearance
+	source Sundrinker
+	destination Lichen
+	name `Liberate Lichen`
+	description `Jump to the Atria system with the CG17 battle fleet and defeat the Alphas in-system.`
+	to offer
+		has "Endgame Alpha 6.2A.3: done"
+	on offer
+		event "EA Battlezone Atria"
+		conversation
+			`Take off and attack Atria.`
+				accept
+	npc
+		government "17th Combat Group"
+		personality heroic launching
+		fleet "Large Republic" 3
+		fleet "Small Republic" 2
+		fleet "Large Militia" 2
+		fleet "Small Militia" 3
+		fleet "Large Independent" 2
+	npc
+		government "9th Combat Group"
+		personality heroic
+		fleet "Large Republic" 3
+		fleet "Small Republic" 2
+		fleet "Large Militia" 2
+		fleet "Small Syndicate" 2
+		fleet "Large Syndicate" 3
+		system "Delta Sagittarii"
+	npc destroy
+		government "Alpha"
+		personality vindictive daring target staying
+		fleet "Alpha Variety" 12
+		system Atria
+		on destroy
+			dialog `All the Alpha ships in-system have been destroyed. It is safe to land on Lichen.`
+	on visit
+		dialog `With the battle raging above, you have landed at the Lichen spaceport. Return to orbit and finish the job.`
+	on complete
+		event "EA Conquest Atria"
+		
+# 6.2A.5 semi-coordinated Alpha fleet cuts off Rastaban again and you have to fight it out in Lesath. Fleet of Independent ships from Shaula arrive to assist. Push to Sargas
+mission `Endgame Alpha 6.2A.5`
+	landing
+	source Lichen
+	destination Lichen
+	to offer
+		has "Endgame Alpha 6.2A.4: done"
+	on offer
+		conversation
+			`You get told that an Alpha fleet cut off the Rastaban fleet in Lesath and you have to jump immediately to reconnect it. Your unit will be assisted by another unit. The Rastaban detachment was heavily damaged, and they will go to Lesath as soon as you are finished.`
+				launch
+	npc destroy
+		government Alpha
+		personality staying daring vindictive tracked target
+			confusion 50
+		fleet "Alpha Variety" 10
+		on destroy
+			dialog `The last of the Alpha ships has been destroyed, return to `
+		
 
-# 6.2A.5.1 Continue all the way to Sargas and fight to liberate it. Planet is mostly destroyed. Huge economic issues and instability likely because tourist trade is probably lost there for a long time.
+# 6.2A.6.1 Continue all the way to Sargas and fight to liberate it. Planet is mostly destroyed. Huge economic issues and instability likely because tourist trade is probably lost there for a long time.
 
-# 6.2A.5.2 Fly back to Atria to resume southern push.
+# 6.2A.6.2 Fly back to Atria to resume southern push.
 
 # 6.2B.2 Take off and jump towards Sargas, big battle, support fleets jump from Rastaban and Girtab (Add note about how they are coordinating through the blackout by using couriers) Land on Trinket.
 

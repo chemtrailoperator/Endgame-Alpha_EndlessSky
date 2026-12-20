@@ -67,6 +67,8 @@ event "EA repaint navy"
 		swizzle 0
 		
 # Mission and Storyline Mechanics \fold
+event `EA 6.2A.2 Break Timer`
+
 event `EA 6.2 Trigger Deadline`
 	
 event `EA Reshroud Keyhole`
@@ -330,7 +332,7 @@ event "EA Republic Martial Law"
 	system "Delta Sagittari"
 		add attributes "martial law"
 		"no raids"
-		government "9th Battle Group"
+		government "9th Combat Group"
 		remove fleet "Small Southern Merchants"
 		add fleet "Large Militia" 1000
 		add fleet "Small Militia" 1000
@@ -2191,11 +2193,37 @@ event "EA Battlezone Aldhibain"
 		remove fleet "Large Single Alpha FII"
 		remove fleet "Small Southern Pirates"
 		remove fleet "Large Southern Pirates"
+		
+event "EA Battlezone Dschubba"
+	system Dschubba
+		remove fleet "Int Single Alpa FI"
+		remove fleet "Small Single Alpha FI"
+		remove fleet "Medium Single Alpha FI"
+		remove fleet "Large Single Alpha FI"
+		remove fleet "Int Single Alpha FII"
+		remove fleet "Small Single Alpha FII"
+		remove fleet "Medium Single Alpha FII"
+		remove fleet "Large Single Alpha FII"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
+
+event "EA Battlezone Atria"
+	system Atria
+		remove fleet "Int Single Alpa FI"
+		remove fleet "Small Single Alpha FI"
+		remove fleet "Medium Single Alpha FI"
+		remove fleet "Large Single Alpha FI"
+		remove fleet "Int Single Alpha FII"
+		remove fleet "Small Single Alpha FII"
+		remove fleet "Medium Single Alpha FII"
+		remove fleet "Large Single Alpha FII"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
 
 # System Conquest Retaken, Alphas Active \fold
 event "EA Conquest Kornephoros"
 	system Kornephoros
-		government "33rd Battle Group"
+		government "33rd Combat Group"
 		fleet "Republic Logistics" 500
 		fleet "Large Republic" 1000
 		fleet "Large Militia" 1100
@@ -2203,18 +2231,19 @@ event "EA Conquest Kornephoros"
 		fleet "Small Republic" 700
 		fleet "Small Militia" 600
 		fleet "Alpha Variety" 3000
+	clear "tribute: Deep"
 	planet Deep
-		clear "tribute: Deep"
-		government "33rd Battle Group"
+		government "33rd Combat Group"
 		attributes "martial law" "post-alpha"
 		add description `Deep is currently under martial law. Some services and jobs may be unavailable.`
 	planet Clink
+		government "Uninhabited"
 		attributes "post-alpha"
 		add description `To destroy a large group of Alphas that retreated to Clink, the Republic used near-surface atomics, rendering a significant portion of the planet hazardous to human life without special equipment. Mining operations were destroyed in the war, and will return when the planet is profitable again.`
 
 event "EA Conquest Aldhibain"
 	system Aldhibain
-		government "17th Battle Group"
+		government "17th Combat Group"
 		fleet "Republic Logistics" 500
 		fleet "Large Republic" 1000
 		fleet "Large Militia" 1100
@@ -2222,16 +2251,47 @@ event "EA Conquest Aldhibain"
 		fleet "Small Republic" 700
 		fleet "Small Militia" 600
 		fleet "Alpha Variety" 3000
-	planet Glaze
-		clear "tribute: Glaze"
-		government "17th Battle Group"
+	clear "tribute: Glaze"
+	planet Aldhibain
+		
+		government "17th Combat Group"
 		attributes "martial law" "post-alpha"
 		add description `Glaze is currently under martial law. Some services and jobs may be unavailable.`
 	planet Charon Station
 		attributes "post-alpha"
 		add description `Despite its extremely cramped interior, there is very little damage of any kind. Much of the station was shut down and the crew moved into empty fuel tanks to conceal themselves, and a few parts were sacrificed to battle damage to make the station appear worn and in disuse. This long term hiding has made everyone on the station even more acutely aware of the size limitations.`
 		
-		
+event `EA Conquest Dschubba`
+	system Dschubba
+		government "17th Combat Group"
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Sundrinker"
+	planet Sundrinker
+		government "17th Combat Group"
+		attributes "martial law" "post-alpha"
+		add description `Sundrinker is currently under martial law. Although this effects little on the planet, it adds a heavy air to the spaceport.`
+
+event `EA Conquest Atria`
+	system Atria
+		government "17th Combat Group"
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Han"
+	planet Han
+		government "17th Combat Group"
+		attributes "martial law" "post-alpha"
+		add description `This planet still retains much of its original biomass, but the scars of war on the planet are still clearly visible.`
 		
 # System Back-To-Normal \fold
 
