@@ -1620,6 +1620,7 @@ event "EA Kornephoros Takeover"
 	"tribute: Clink" *= 0
 	planet Clink
 		government "Alpha"
+		security 0
 		tribute 300
 			threshold 1000
 			fleet "Marauder fleet I Alpha" 5
@@ -2252,12 +2253,12 @@ event "EA Conquest Aldhibain"
 		fleet "Small Militia" 600
 		fleet "Alpha Variety" 3000
 	clear "tribute: Glaze"
-	planet Aldhibain
-		
+	planet Glaze
 		government "17th Combat Group"
 		attributes "martial law" "post-alpha"
 		add description `Glaze is currently under martial law. Some services and jobs may be unavailable.`
-	planet Charon Station
+	planet "Charon Station"
+		government "Free Worlds"
 		attributes "post-alpha"
 		add description `Despite its extremely cramped interior, there is very little damage of any kind. Much of the station was shut down and the crew moved into empty fuel tanks to conceal themselves, and a few parts were sacrificed to battle damage to make the station appear worn and in disuse. This long term hiding has made everyone on the station even more acutely aware of the size limitations.`
 		

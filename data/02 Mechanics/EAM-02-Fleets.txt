@@ -14,6 +14,21 @@
 
 # Storyline Fleets \open
 
+fleet "Combat Group Detail 1"
+	government "17th Combat Group"
+	personality escort heroic unconstrained
+	names "republic capital"
+	fighters
+		names "republic fighter"
+	variant
+		"Carrier" 3
+		"Cruiser" 2
+		"Frigate" 2
+		"Gunboat" 3
+		"Rainmaker" 2
+		"Lance" 18
+		"Combat Drone" 32
+
 fleet "Remnant Watcher"
 	government "Remnant"
 	names "remnant"

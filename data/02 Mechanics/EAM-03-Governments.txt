@@ -258,7 +258,7 @@ government "12th Combat Group"
 	"hostile disabled hail" "hostile disabled"
 	"ship bribe rejection hail" "ship bribe rejection navy"
 
-government "12th Combat Group"
+government "9th Combat Group"
 	swizzle 15
 	color "endgame alpha: republic martial law"
 	"crew attack" 1.5
@@ -278,7 +278,7 @@ government "12th Combat Group"
 		"Navy Intelligence" 1
 		"Navy (Oathkeeper)" 1
 		"Neutral" .1
-		"9th Combat Group" 1000
+		"12th Combat Group" 1000
 		"33rd Combat Group" 1000
 		"17th Combat Group" 1000
 	"friendly hail" "friendly navy"
