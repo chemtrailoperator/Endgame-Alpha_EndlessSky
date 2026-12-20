@@ -58,7 +58,7 @@ Added Systems:
 	Aurora
 
 Trashed Systems and Planets:
-	Deep (Remove 50% of lights) 										 Theres no lights - LA
+	Deep (Remove 50% of lights) 										 There's no lights - LA
 	Clink (Pock-mark with nuclear craters.)
 	Lichen (Brown blotches and lines across green surface)
 	Solace (Remove 50% of lights)
