@@ -2220,6 +2220,21 @@ event "EA Battlezone Atria"
 		remove fleet "Large Single Alpha FII"
 		remove fleet "Small Southern Pirates"
 		remove fleet "Large Southern Pirates"
+		
+event "EA Battlezone Sargas"
+	system Sargas
+		remove fleet "Int Single Alpa FI"
+		remove fleet "Small Single Alpha FI"
+		remove fleet "Medium Single Alpha FI"
+		remove fleet "Large Single Alpha FI"
+		remove fleet "Int Single Alpha FII"
+		remove fleet "Small Single Alpha FII"
+		remove fleet "Medium Single Alpha FII"
+		remove fleet "Large Single Alpha FII"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
+
+
 
 # System Conquest Retaken, Alphas Active \fold
 event "EA Conquest Kornephoros"
@@ -2244,7 +2259,7 @@ event "EA Conquest Kornephoros"
 
 event "EA Conquest Aldhibain"
 	system Aldhibain
-		government "17th Combat Group"
+		government "33rd Combat Group"
 		fleet "Republic Logistics" 500
 		fleet "Large Republic" 1000
 		fleet "Large Militia" 1100
@@ -2254,7 +2269,7 @@ event "EA Conquest Aldhibain"
 		fleet "Alpha Variety" 3000
 	clear "tribute: Glaze"
 	planet Glaze
-		government "17th Combat Group"
+		government "33rd Combat Group"
 		attributes "martial law" "post-alpha"
 		add description `Glaze is currently under martial law. Some services and jobs may be unavailable.`
 	planet "Charon Station"
