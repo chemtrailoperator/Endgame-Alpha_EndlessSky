@@ -13,6 +13,8 @@
 # You should have received a copy of the GNU General Public License along with
 # this program. If not, see <https://www.gnu.org/licenses/>.
 
+# Fleet and Variant definitions for Laser-equipped ships can be found in EAD-04-Lasers
+
 # Supercarriers \open
 ship "Modified Supercarrier"
 	"display name" "Alpha Supercarrier"
