@@ -197,7 +197,7 @@ outfit "Nano Machines"
 	category "Chemtrail Components"
 	thumbnail "outfit/unknown"
 	"chemtrail tank" -1
-	description "These little machines work wonders inside the blood vessels of those unfortunate enough to ingest them. As long as you avoid an atmosphere in which there is commerical air travel, you'll be fine!"
+	description "These little machines work wonders inside the blood vessels of those unfortunate enough to ingest them. As long as you avoid an atmosphere in which there is commercial air travel, you'll be fine!"
 
 outfit "Cesium Dust"
 	category "Chemtrail Components"
