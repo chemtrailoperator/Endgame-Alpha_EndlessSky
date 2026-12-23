@@ -2294,6 +2294,22 @@ event `EA Conquest Atria`
 		attributes "martial law" "post-alpha"
 		add description `This planet still retains much of its original biomass, but the scars of war on the planet are still clearly visible.`
 		
+event `EA Conquest Sargas`
+	system Sargas
+		government "9th Combat Group"
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Trinket"
+	planet Trinket
+		government "9th Combat Group"
+		attributes "martial law" "post-alpha"
+		add description `Almost all of the economy of Trinket was destroyed during Alpha occupation, and it is not likely to heal quickly, since tourism will not restart until other services are available elsewhere.`
+		
 # System Back-To-Normal \fold
 
 # Martial Law Behaviors

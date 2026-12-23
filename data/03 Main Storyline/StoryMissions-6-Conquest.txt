@@ -388,6 +388,8 @@ mission `Endgame Alpha 6.2A.4`
 # 6.2A.5 semi-coordinated Alpha fleet cuts off Rastaban again and you have to fight it out in Lesath. Fleet of Independent ships from Shaula arrive to assist. Push to Sargas
 mission `Endgame Alpha 6.2A.5`
 	landing
+	name `Reconnect Combat Groups`
+	description `An Alpha force has re-occupied Lesath and disconnected CG9 from the front. Remove the threat, and return to Lichen.`
 	source Lichen
 	destination Lichen
 	to offer
@@ -404,9 +406,66 @@ mission `Endgame Alpha 6.2A.5`
 		system Lesath
 		on destroy
 			dialog `The last of the Alpha ships has been destroyed, return to Lichen.`
-		
+	npc
+		government "Independent"
+		personality heroic
+		fleet "Pirate Raid" 4
+		system Shaula
+		on encounter
+			conversation
+				`A large fleet of Pirate ships jump into the system from the Shaula hyperspace lane. One of the ships hails you. "We're here to help. Alphas are bad for business."`
 
-# 6.2A.6.1 Continue all the way to Sargas and fight to liberate it. Planet is mostly destroyed. Huge economic issues and instability likely because tourist trade is probably lost there for a long time.
+# 6.2A.6.1 After returning to Lichen, continue all the way to Sargas and fight to liberate it. Planet is mostly destroyed. Huge economic issues and instability likely because tourist trade is probably lost there for a long time.
+mission `Endgame Alpha 6.2A.6.1`
+	landing
+	clearance
+	source Lichen
+	destination Trinket
+	deadline 4
+	name `Attack Sargas`
+	description `Liberate Trinket in the Sargas system from Alpha occupation.`
+	to offer
+		has "Endgame Alpha 6.2A.5: done"
+	on offer
+		event "EA Battlezone Sargas"
+		conversation
+			`Even with the work you've just done there, it's time to go back to Lesath already. This time, jump all the way to Sargas and liberate Trinket. You will be assisted by an independent detachment from Shaula and the 9th Combat Group`
+				accept
+	npc kill
+		government "Alpha"
+		personality staying vindictive ramming daring target
+		system Sargas
+		fleet "Alpha Variety" 10
+		on destroy
+			dialog `As the last of the Alpha ships blows up, a hail comes from Trinket. "Captain <last>! You are cleared to land!`
+	
+	on complete
+		event "EA Conquest Sargas"
+		conversation
+			`The planet Trinket has been heavily scarred by Alpha occupation, and with its economy it is not likely to recover quickly, since tourism will be largely nonexistent until other planets in the area rebuild as well. Trinket will go under control of the 9th Combat Group for logistical reasons.`
+			
+	npc
+		government "17th Combat Group"
+		personality heroic unconstrained
+		fleet "Large Republic" 3
+		fleet "Small Republic" 3
+		fleet "Large Militia" 2
+		fleet "Small Militia" 2
+		fleet "Large Independent" 1
+	npc
+		government "Independent"
+		personality vindictive
+		system Shaula
+		fleet "Large Independent" 3
+		fleet "Small Independent" 2
+	npc
+		government "9th Combat Group"
+		personality heroic
+		system Rastaban
+		fleet "Large Republic" 2
+		fleet "Small Republic" 2
+		fleet "Large Militia" 3
+		fleet "Small Militia" 3
 
 # 6.2A.6.2 Fly back to Atria to resume southern push.
 
