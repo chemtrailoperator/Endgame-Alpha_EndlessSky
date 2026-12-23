@@ -437,12 +437,7 @@ mission `Endgame Alpha 6.2A.6.1`
 		system Sargas
 		fleet "Alpha Variety" 10
 		on destroy
-			dialog `As the last of the Alpha ships blows up, a hail comes from Trinket. "Captain <last>! You are cleared to land!`
-	
-	on complete
-		event "EA Conquest Sargas"
-		conversation
-			`The planet Trinket has been heavily scarred by Alpha occupation, and with its economy it is not likely to recover quickly, since tourism will be largely nonexistent until other planets in the area rebuild as well. Trinket will go under control of the 9th Combat Group for logistical reasons.`
+			dialog `As the last of the Alpha ships blows up, a hail comes from Trinket. "Captain <last>! You are cleared to land!`		
 			
 	npc
 		government "17th Combat Group"
@@ -468,11 +463,63 @@ mission `Endgame Alpha 6.2A.6.1`
 		fleet "Small Militia" 3
 
 # 6.2A.6.2 Fly back to Atria to resume southern push.
+mission `Endgame Alpha 6.2A.6.2`
+	landing
+	source Trinket
+	destination Lichen
+	name `Return to Atria`
+	description `Travel to Lichen in the Atria system to resume the southern push.`
+	to offer
+		has "Endgame Alpha 6.2A.6.1: done"
+	on offer
+		event "EA Conquest Sargas"
+		conversation
+			`The planet Trinket has been heavily scarred by Alpha occupation, and with its economy it is not likely to recover quickly, since tourism will be largely nonexistent until other planets in the area rebuild as well. Trinket will go under control of the 9th Combat Group for logistical reasons. Return to Lichen.`
+	on complete
+		payment 2000000
+		conversation
+			`The Republic authorizes an extra logistical alotment of 2 Million Credits for your fleet.`
 
 # 6.2B.2 Take off and jump towards Sargas, big battle, support fleets jump from Rastaban and Girtab (Add note about how they are coordinating through the blackout by using couriers) Land on Trinket.
-
+mission `Endgame Alpha 6.2B.2`
+	landing
+	clearance
+	source Deep
+	destination Trinket
+	name `Liberate Trinket`
+	description `Jump to the Sargas system and destroy Alpha fleet assets there.`
+	to offer
+		has "EA Run 6.2B"
+		not "EA Run 6.2A"
+	on offer
+		event "EA Battlezone Sargas"
+		conversation
+			`Immediately take off and jump towards Sargas to defeat the Alphas there.`
+	npc kill
+		government "Alpha"
+		personality vindictive ramming daring target staying
+		fleet "Large Syndicate Alpha" 5
+		fleet "Large Southern Pirates Alpha" 6
+		fleet "Large Independent Alpha" 5
+		fleet "Large CCOR Alpha" 4
+		on destroy
+			dialog `All Alpha assets in this system have been destroyed. It is safe to land on Glaze`
+		system Sargas
+	npc
+		government "17th Combat Group"
+		personality heroic launching
+		fleet "Large Republic" 4
+		fleet "Small Republic" 3
+		fleet "Large Militia" 4
+		fleet "Small Militia" 2
+		on destroy
+			dialog `The 17th Combat Group has been destroyed!`
+			set "EA 6.2B.2 17th Destroyed"
+			
 # 6.2B.3 Next Step is to go to Dschubba, take off and jump into Lesath (In Lesath, Independent fleet of heavy warships arrive to assist because Alphas are bad for business), wait for Rastaban and Girtab reinforcements to arrive, jump to Dschubba (not much fighting here, planet is mostly intact for some reason. During Genome missions, explain that the Sundrinker monks had discovered a neurotoxin that worked against Alphas, and had been sabotaging efforts to occupy the planet.)
-
+mission `Endgame Alpha 6.2B.3`
+	landing
+	source 
 # 6.2B.4 Jump towards Atria to battle there, planet is scorched, a bunch of the villages are destroyed, but the planet is retaken. Rastaban line manages to push through to help. 
 
 # 6.3 Promotion to Rear Admiral, conquest of remaining federated systems Han, Alniyat, Antares, Graffias, Pherkad \fold
