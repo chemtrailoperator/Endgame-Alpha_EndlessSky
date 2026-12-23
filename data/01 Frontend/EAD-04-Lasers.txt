@@ -1,3 +1,18 @@
+# Copyright (c) 2026 by ChemtrailOperator
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+# This file was written with ChemtrailOperator's EndlessSkyDark N++ UDL. Available on Github.
+
+# Outfit Definitions \open
 outfit "Small Lasing Generator"
 	category "Systems"
 	series "Special Systems"
@@ -21,14 +36,14 @@ outfit "Large Lasing Generator"
 	cost 2450000
 	thumbnail "outfit/large lasing generator"
 	"mass" 44
-	"outfit space" -44
-	"lasing power" 5
+	"outfit space" -40
+	"lasing power" 6
 	linked "Green Optical Laser"
 	linked "Blue Optical Laser"
 	linked "Red Optical Laser"
 	linked "UV Optical Laser"
 	description "By adding more otical fibers, the length of this spool is impressive. Light travels more than a thousand kilometers from the diode before reaching the systems that distribute it throughout the ship. As in the other generators, the coiled fibers serve as a lasing medium that can produce an intense beam of light, and can be gain-switched to pulse at a variety of frequencies. The produced laser light, which can be converted to a number of wavelengths, can be easily tapped and routed via optical fibers or mirrors to a number of turrets on a ship, eliminating the need for the heavy lasing generator to be anywhere near the turret itself."
-	description "	The wavelength of light produced in the coil can altered by swapping the diodes and fiber dopants, allowing the Large Lasing Generator to support many different combinations of lasers, and it handles the needs of the Ultraviolet Optical Laser with ease."
+	description "	The wavelength of light produced in the coil can altered by swapping the diodes and fiber dopants, allowing the much more efficient Large Lasing Generator to support many different combinations of lasers, and it handles the needs of the Ultraviolet Optical Laser with ease."
 
 outfit "IR Optical Laser"
 	"display name" "Red Optical Laser"
@@ -70,36 +85,6 @@ outfit "IR Optical Laser"
 	description "This lightweight turret can be fed a beam of light from a lasing generator, which is then combined and focused to produce an intense beam ideal for heating the surface it contacts. While a normal offensive laser is tuned to do the most damage to shields and hulls, this beam is primarily infrared, below the visible spectrum, optimized for destroying asteroids and heating ships. Like other lasers, this weapon is subject to the effects of diffraction, causing its damage to become less intense with distance while also rendering it invisible. To make it useful, this beam is equipped with a coaxial optical system outputting a red laser, allowing the beam to be targeted from an exceptional range. Despite the tenuous damage at the edge of the laser's reach, this laser is formidable. It is highly efficient in the heat domain, since the low-frequency light is effectively absorbed by the heavy materials of most ships."
 	description "	The turret itself only contains the optics needed to synthesize, focus, and target the beam, allowing the laser light to be produced elsewhere. Because of this, an Optical Lasing Generator is needed to run this turret, although one generator is strong enough to support multiple lasers."
 
-effect "laser red glare"
-	sprite "effect/optical laser red glare"
-		"frame rate" 3
-		"random start frame"
-		"rewind"
-	"lifetime" 1
-	"absolute angle" 0
-
-effect "laser red reflection"
-	sprite "effect/laser red reflection"
-		"random start frame"
-		"scale" 0.125
-	"lifetime" 1
-	"random lifetime" 3
-	"random velocity" -90
-	"velocity scale" -0.0003
-
-effect "laser red scattering"
-	sprite "effect/laser red reflection"
-		"frame rate" 3
-		"scale" 0.5
-	"lifetime" 3
-	"velocity scale" 0
-
-
-
-
-
-
-
 outfit "UV Optical Laser"
 	"display name" "Ultraviolet Optical Laser"
 	category "Turrets"
@@ -137,6 +122,34 @@ outfit "UV Optical Laser"
 		"dropoff modifier" 0
 	description "With increasing frequency, loss per unit of distance increases. While the UV laser takes the same amount of lasing power, it adds another set of lasing diodes within the core of the focusing and directing system that takes more power and releases heat, but significantly increases energy output."
 	description "	The turret itself primarily contains the optics needed to synthesize, focus, and target the beam, allowing the laser light to be produced elsewhere. Because of this, an Optical Lasing Generator is needed to run this turret, providing enough power to support one UV laser."
+	
+	
+	
+	
+# Effects \fold
+effect "laser red glare"
+	sprite "effect/optical laser red glare"
+		"frame rate" 3
+		"random start frame"
+		"rewind"
+	"lifetime" 1
+	"absolute angle" 0
+
+effect "laser red reflection"
+	sprite "effect/laser red reflection"
+		"random start frame"
+		"scale" 0.125
+	"lifetime" 1
+	"random lifetime" 3
+	"random velocity" -90
+	"velocity scale" -0.0003
+
+effect "laser red scattering"
+	sprite "effect/laser red reflection"
+		"frame rate" 3
+		"scale" 0.5
+	"lifetime" 3
+	"velocity scale" 0
 
 effect "uv laser glare"
 	sprite "effect/uv optical laser glare"
@@ -162,11 +175,801 @@ effect "uv laser scattering"
 	"lifetime" 3
 	"velocity scale" 0
 
+# Sales \fold
+
 outfitter "EA Laser Tester"
 	"Small Lasing Generator"
 	"Large Lasing Generator"
+	"Green Optical Laser"
+	"Blue Optical Laser"
+	"Optical Lasing Generator"
 	"IR Optical Laser"
 	"UV Optical Laser"
 
 planet "Navigeo Yards"
 	add outfitter "EA Laser Tester"
+	
+planet "New Boston"
+	add outfitter "EA Laser Tester"
+	
+# Variants \fold
+ship "Auxiliary" "Auxiliary (Optical)"
+	outfits
+		"Liquid Helium Cooler"
+		"D67-TM Shield Generator"
+		"D94-YV Shield Generator"
+		"Fusion Reactor"
+		"Green Optical Laser" 2
+		"IR Optical Laser" 2
+		"LP288a Battery Pack"
+		"Large Radar Jammer"
+		Ramscoop
+		"Scram Drive"
+		"Sidewinder Missile" 90
+		"Sidewinder Missile Launcher" 2
+		"Small Lasing Generator" 2
+		"Water Coolant System"
+		"X1700 Ion Thruster"
+		"X4700 Ion Thruster"
+		"X5200 Ion Steering"
+
+ship "Carrier" "Carrier (Optical)"
+	outfits
+		"D94-YV Shield Generator" 2
+		"Fragmentation Grenades" 40
+		"Fusion Reactor"
+		"Green Optical Laser"
+		Hyperdrive
+		"LP288a Battery Pack"
+		"Large Lasing Generator"
+		"Large Radar Jammer" 2
+		"Laser Rifle" 40
+		"Meteor Missile" 60
+		"Meteor Missile Launcher" 2
+		"Security Station" 2
+		"Sidewinder Missile" 184
+		"Sidewinder Missile Rack" 8
+		"Tactical Scanner"
+		Torpedo 60
+		"Torpedo Launcher" 2
+		"UV Optical Laser" 2
+		"Water Coolant System"
+		"X4200 Ion Steering"
+		"X5700 Ion Thruster"
+		"Liquid Helium Cooler"
+		
+ship "Cruiser" "Cruiser (Optical)"
+	outfits
+		"Liquid Nitrogen Cooler" 2
+		"Blue Optical Laser" 2
+		"D67-TM Shield Generator"
+		"Fragmentation Grenades" 20
+		"Fusion Reactor"
+		"Green Optical Laser" 2
+		Hyperdrive
+		"LP288a Battery Pack"
+		"Large Lasing Generator"
+		"Large Radar Jammer" 2
+		"Laser Rifle" 20
+		"Particle Cannon" 4
+		"Security Station"
+		"Sidewinder Missile" 90
+		"Sidewinder Missile Launcher" 2
+		"Tactical Scanner"
+		"X4200 Ion Steering"
+		"X4700 Ion Thruster"
+
+ship "Rumskib Destroyer" "Destroyer (Optical)"
+	outfits
+		"A860 Atomic Thruster"
+		"A865 Atomic Steering"
+		Brig
+		"Cargo Scanner"
+		"D67-TM Shield Generator"
+		"Fragmentation Grenades" 10
+		"Green Optical Laser" 2
+		Hyperdrive
+		"LP288a Battery Pack"
+		"Large Lasing Generator"
+		"Laser Rifle" 35
+		"NT-200 Nucleovoltaic"
+		"Outfit Scanner"
+		"Outfits Expansion"
+		"Particle Cannon" 2
+		"Quad Beam Laser" 2
+		"Security Station"
+		"Tactical Scanner"
+		"UV Optical Laser" 2
+		"Volcano Afterburner"
+		"Water Coolant System"
+		"Liquid Helium Cooler"
+		
+ship "Escape Ship" "Escape Ship (Optical)"
+	outfits
+		"D67-TM Shield Generator"
+		"D94-YV Shield Generator"
+		"Fusion Reactor"
+		"Green Optical Laser" 4
+		"LP288a Battery Pack"
+		"Large Lasing Generator"
+		"Scram Drive"
+		"Small Lasing Generator"
+		"UV Optical Laser" 2
+		"Water Coolant System"
+		"X1700 Ion Thruster"
+		"X4700 Ion Thruster"
+		"X5200 Ion Steering"
+		
+ship "Frigate" "Frigate (Optical)"
+	outfits
+		"Cooling Ducts"
+		"D41-HY Shield Generator"
+		"Fragmentation Grenades" 5
+		"Green Optical Laser" 2
+		Hyperdrive
+		"IR Optical Laser"
+		"LP036a Battery Pack"
+		"LP072a Battery Pack"
+		"Laser Rifle" 5
+		"NT-200 Nucleovoltaic"
+		"Optical Lasing Generator"
+		"Particle Cannon" 2
+		"Security Station"
+		Torpedo 60
+		"Torpedo Launcher" 2
+		"X3200 Ion Steering"
+		"X3700 Ion Thruster"
+
+ship "Gunboat" "Gunboat (Optical)"
+	outfits
+		"Blue Optical Laser"
+		Brig
+		"Cargo Scanner"
+		"D14-RN Shield Generator"
+		"Heavy Laser" 2
+		Hyperdrive
+		"LP144a Battery Pack"
+		"Outfit Scanner"
+		"RT-I Radiothermal"
+		"Small Lasing Generator"
+		"Small Radar Jammer"
+		"Tactical Scanner"
+		"X2200 Ion Steering"
+		"X3700 Ion Thruster"
+
+ship "Hailstorm" "Hailstorm (Optical)"
+	outfits
+		"D14-RN Shield Generator"
+		"Green Optical Laser"
+		Hyperdrive
+		"LP072a Battery Pack"
+		"Meteor Missile" 240
+		"Meteor Missile Launcher" 8
+		"Small Lasing Generator"
+		"X2200 Ion Steering"
+		"X3700 Ion Thruster"
+		"nGVF-BB Fuel Cell"
+
+ship "Hawkeye" "Hawkeye (Overwatch)"
+	outfits
+		"Cargo Scanner"
+		"D41-HY Shield Generator"
+		"Fragmentation Grenades" 5
+		"Green Optical Laser" 2
+		"Hai Cuttlefish Jammer" 2
+		Hyperdrive
+		"LP036a Battery Pack"
+		"Large Lasing Generator"
+		"Large Radar Jammer" 3
+		"Laser Rifle" 5
+		"NT-200 Nucleovoltaic"
+		"Outfit Scanner"
+		"Security Station"
+		"Tactical Scanner" 4
+		Torpedo 60
+		"Torpedo Launcher" 2
+		"UV Optical Laser"
+		"X3200 Ion Steering"
+		"X3700 Ion Thruster"
+
+ship "Heavy Auxiliary" "Heavy Auxiliary (Optical)"
+	outfits
+		"A860 Atomic Thruster"
+		"A865 Atomic Steering"
+		"Blue Optical Laser" 2
+		"D67-TM Shield Generator"
+		"D94-YV Shield Generator"
+		"Fusion Reactor"
+		"Green Optical Laser" 2
+		"IR Optical Laser" 2
+		"LP576a Battery Pack"
+		"Large Radar Jammer" 2
+		"Optical Lasing Generator" 2
+		Ramscoop
+		"Scram Drive"
+		"Sidewinder Missile" 90
+		"Sidewinder Missile Launcher" 2
+		"Small Lasing Generator"
+		"Water Coolant System"
+		
+ship "Modified Gunboat" "Modified Gunboat (Optical)"
+	outfits
+		"Cooling Ducts"
+		"D14-RN Shield Generator"
+		"Heavy Laser" 4
+		Hyperdrive
+		"LP072a Battery Pack"
+		"RT-I Radiothermal"
+		"Small Lasing Generator"
+		"Tactical Scanner"
+		"UV Optical Laser"
+		"X2200 Ion Steering"
+		"X3700 Ion Thruster"
+
+ship "Supercarrier" "Supercarrier (Optical)"
+	outfits
+		"Liquid Helium Cooler"
+		"A860 Atomic Thruster"
+		"Armageddon Core"
+		"D94-YV Shield Generator" 2
+		"Fragmentation Grenades" 40
+		"Green Optical Laser" 2
+		Hyperdrive
+		"Large Lasing Generator"
+		"Large Radar Jammer" 2
+		"Laser Rifle" 40
+		"Meteor Missile" 60
+		"Meteor Missile Launcher" 2
+		"Security Station" 2
+		Supercapacitor 4
+		"Tactical Scanner"
+		Torpedo 120
+		"Torpedo Launcher" 4
+		"UV Optical Laser" 2
+		"Water Coolant System"
+		"X4200 Ion Steering"
+
+ship "Supercruiser" "Supercruiser (Optical)"
+	outfits
+		"Liquid Helium Cooler"
+		"D67-TM Shield Generator"
+		"Fragmentation Grenades" 20
+		"Fusion Reactor"
+		"Green Optical Laser" 3
+		Hyperdrive
+		"IR Optical Laser" 2
+		"LP072a Battery Pack" 2
+		"Large Lasing Generator"
+		"Large Radar Jammer"
+		"Laser Rifle" 20
+		"Liquid Nitrogen Cooler"
+		"Optical Lasing Generator"
+		"Particle Cannon" 4
+		"Security Station"
+		"Tactical Scanner"
+		Torpedo 60
+		"Torpedo Launcher" 2
+		"UV Optical Laser" 2
+		"X4200 Ion Steering"
+		"X4700 Ion Thruster"
+
+ship "Blackbird" "Blackbird (Optical)"
+	outfits
+		"Liquid Nitrogen Cooler"
+		"D23-QP Shield Generator"
+		"Green Optical Laser"
+		Hyperdrive
+		"IR Optical Laser"
+		"Impala Plasma Steering"
+		"Impala Plasma Thruster"
+		"KP-6 Photovoltaic Array" 3
+		"LP072a Battery Pack"
+		"S3 Thermionic"
+		"Small Lasing Generator"
+		"Small Radar Jammer"
+
+ship "Argosy" "Argosy (Optical)"
+	outfits
+		"Capybara Reverse Thruster"
+		"D23-QP Shield Generator"
+		"Green Optical Laser"
+		"Greyhound Plasma Steering"
+		"Greyhound Plasma Thruster"
+		Hyperdrive
+		"LP072a Battery Pack"
+		"Meteor Missile" 60
+		"Meteor Missile Launcher" 2
+		"Optical Lasing Generator"
+		"RT-I Radiothermal"
+		"UV Optical Laser"
+
+ship "Nest" "Nest (Optical)"
+	outfits
+		"Liquid Nitrogen Cooler"
+		"Blue Optical Laser" 2
+		"D41-HY Shield Generator" 2
+		"Green Optical Laser" 2
+		"Greyhound Plasma Thruster"
+		Hyperdrive
+		"Impala Plasma Steering"
+		"LP072a Battery Pack"
+		"Large Lasing Generator"
+		"Large Radar Jammer"
+		"Laser Rifle" 2
+		"Meteor Missile" 60
+		"Meteor Missile Launcher" 2
+		"S3 Thermionic"
+
+ship "Roost" "Roost (Optical)"
+	outfits
+		"Liquid Nitrogen Cooler"
+		"Blue Optical Laser" 2
+		"D41-HY Shield Generator" 4
+		"Green Optical Laser" 2
+		"Greyhound Plasma Thruster"
+		Hyperdrive
+		"Impala Plasma Steering"
+		"LP072a Battery Pack"
+		"Large Lasing Generator"
+		"Large Radar Jammer"
+		"Laser Rifle" 2
+		"Meteor Missile" 60
+		"Meteor Missile Launcher" 2
+		"S3 Thermionic"
+		"Tactical Scanner"
+
+ship "Skein" "Skein (Optical)"
+	outfits
+		"Liquid Nitrogen Cooler"
+		"Blue Optical Laser" 2
+		"Capybara Reverse Thruster"
+		"D67-TM Shield Generator" 4
+		"Green Optical Laser" 2
+		"Greyhound Plasma Thruster"
+		Hyperdrive
+		"Impala Plasma Steering"
+		"LP072a Battery Pack"
+		"Large Lasing Generator"
+		"Laser Rifle" 4
+		"Meteor Missile" 29
+		"Meteor Missile Box"
+		"Meteor Missile Pod" 2
+		"S3 Thermionic"
+		"Tactical Scanner"
+
+ship "Bastion" "Bastion (Optical)"
+	outfits
+		"Cooling Ducts"
+		"D67-TM Shield Generator"
+		"Green Optical Laser"
+		"Heavy Rocket" 60
+		"Heavy Rocket Launcher" 2
+		"Heavy Rocket Rack" 2
+		Hyperdrive
+		"IR Optical Laser"
+		"Impala Plasma Steering"
+		"Impala Plasma Thruster"
+		"LP144a Battery Pack"
+		"Laser Rifle" 7
+		"Plasma Cannon" 2
+		"S3 Thermionic"
+		"Small Lasing Generator"
+		"Tactical Scanner"
+		"Water Coolant System"
+		"nGVF-BB Fuel Cell"
+
+ship "Dreadnought" "Dreadnought (Optical)"
+	outfits
+		"Blue Optical Laser"
+		"Breeder Reactor"
+		"D41-HY Shield Generator"
+		"Green Optical Laser" 2
+		Hyperdrive
+		"LP072a Battery Pack"
+		"Large Lasing Generator"
+		"Laser Rifle" 25
+		"Liquid Helium Cooler"
+		"Orca Plasma Steering"
+		"Orca Plasma Thruster"
+		"S3 Thermionic"
+		"Small Lasing Generator"
+		"Small Radar Jammer"
+		"Tactical Scanner"
+		Torpedo 120
+		"Torpedo Launcher" 4
+		"UV Optical Laser" 2
+
+ship "Osprey" "Osprey (Optical)"
+	outfits
+		"Breeder Reactor"
+		"D41-HY Shield Generator"
+		Hyperdrive
+		"IR Optical Laser" 2
+		"Impala Plasma Steering"
+		"Impala Plasma Thruster"
+		"LP036a Battery Pack"
+		"Large Radar Jammer"
+		"Laser Rifle" 3
+		"Liquid Helium Cooler"
+		"Plasma Cannon" 4
+		"Small Lasing Generator"
+
+ship "Falcon" "Falcon (Optical)"
+	outfits
+		"Liquid Helium Cooler"
+		"Breeder Reactor"
+		"D41-HY Shield Generator"
+		"Green Optical Laser" 2
+		Hyperdrive
+		"Impala Plasma Steering"
+		"Impala Plasma Thruster"
+		"KP-6 Photovoltaic Array"
+		"KP-6 Photovoltaic Panel" 2
+		"LP144a Battery Pack"
+		"Large Lasing Generator"
+		"Large Radar Jammer"
+		"Laser Rifle" 15
+		"Liquid Nitrogen Cooler"
+		"Plasma Cannon" 2
+		Torpedo 60
+		"Torpedo Launcher" 2
+		"UV Optical Laser" 2
+
+
+# Republic Fleet Changes \fold
+event "EA Upgrade Republic Fleets"
+	fleet "Small Republic"
+		add variant 6
+			"Rainmaker"
+			"Hailstorm"
+			"Modified Gunboat"
+		add variant 5
+			"Modified Gunboat"
+			"Rainmaker"
+		add variant 4 
+			"Modified Gunboat"
+			"Gunboat"
+		add variant 5
+			"Frigate"
+			"Hailstorm"
+			"Hawkeye"
+		add variant 3
+			"Gunboat"
+			"Hailstorm"
+		add variant 4
+			"Modified Gunboat"
+		add variant 4
+			"Hailstorm"
+		add variant 9
+			"Rainmaker"
+			"Hailstorm (Optical)"
+			"Modified Gunboat (Optical)"
+		add variant 8
+			"Modified Gunboat (Optical)"
+			"Rainmaker"
+		add variant 6
+			"Frigate (Optical)"
+			"Rainmaker"
+		add variant 6 
+			"Modified Gunboat (Optical)"
+			"Gunboat (Optical)"
+		add variant 8
+			"Frigate (Optical)"
+			"Hailstorm (Optical)"
+			"Hawkeye (Optical)"
+		add variant 5
+			"Gunboat (Optical)"
+			"Hailstorm (Optical)"
+		add variant 9
+			"Gunboat (Optical)"
+		add variant 6
+			"Modified Gunboat (Optical)"
+		add variant 6
+			"Hailstorm (Optical)"
+			
+	fleet "Large Republic"
+		add variant 5
+			"Frigate" 2
+			"Hailstorm"
+			"Gunboat"
+		add variant 4
+			"Supercruiser"
+			"Combat Drone" 6
+			"Modified Gunboat"
+		add variant 2
+			"Carrier"
+			"Lance" 8
+			"Combat Drone" 6
+			"Hawkeye"
+			"Modified Gunboat"
+		add variant 1
+			"Cruiser"
+			"Combat Drone" 4
+			"Frigate" 2
+			"Hawkeye"
+		add variant 1
+			"Frigate"
+			"Rainmaker" 2
+			"Gunboat"
+			"Modified Gunboat" 2
+		add variant 8
+			"Frigate (Optical)" 2
+			"Hailstorm (Optical)"
+			"Gunboat (Optical)"
+		add variant 5
+			"Cruiser (Optical)"
+			"Combat Drone (Optical)" 4
+		add variant 6
+			"Supercruiser (Optical)"
+			"Combat Drone (Optical)" 6
+			"Modified Gunboat (Optical)"
+		add variant 5
+			"Cruiser (Optical)"
+			"Combat Drone (Optical)" 4
+			"Frigate (Optical)"
+			"Rainmaker (Optical)"
+		add variant 3
+			"Carrier (Optical)"
+			"Lance (Optical)" 8
+			"Combat Drone (Optical)" 6
+			"Hawkeye (Optical)"
+			"Modified Gunboat (Optical)"
+		add variant 2
+			"Cruiser (Optical)"
+			"Combat Drone (Optical)" 4
+			"Frigate (Optical)" 2
+			"Hawkeye (Optical)"
+		add variant 2
+			"Frigate (Optical)"
+			"Rainmaker (Optical)" 2
+			"Gunboat (Optical)"
+			"Modified Gunboat (Optical)" 2
+
+	fleet "Republic Logistics"
+		add variant 5
+			"Auxiliary (Optical)"
+		add variant 3
+			"Auxiliary (Optical)" 2
+		add variant 1
+			"Auxiliary (Optical)" 3
+		add variant 6
+			"Heavy Auxiliary (Optical)"
+		add variant 3
+			"Auxiliary (Optical)"
+			"Heavy Auxiliary"
+		add variant 1
+			"Auxiliary (Optical)"
+			"Heavy Auxiliary" 2
+		add variant 3
+			"Escape Ship"
+		add variant 3
+			"Escape Ship (Optical)"
+		add variant 3
+			"Heavy Auxiliary"
+
+fleet "EA LoB Republic"
+	government "Republic"
+	names "republic capital"
+	fighters
+		names "republic fighter"
+	cargo 0
+	personality
+		heroic opportunistic
+	variant 3
+		"Cruiser"
+		"Combat Drone" 4
+		"Supercruiser"
+		"Combat Drone" 6
+		"Hawkeye"
+		"Hailstorm"
+	variant 4
+		"Supercruiser" 2
+		"Combat Drone" 12
+		"Modified Gunboat" 2
+		"Hawkeye"
+		"Hailstorm"
+	variant 3
+		"Cruiser" 2
+		"Combat Drone" 8
+		"Frigate" 2
+		"Hawkeye"
+		"Hailstorm" 2
+	variant 2
+		"Carrier"
+		"Lance" 8
+		"Combat Drone" 6
+		"Hawkeye"
+		"Modified Gunboat"
+	variant 1
+		"Carrier"
+		"Lance" 8
+		"Combat Drone" 6
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate" 2
+		"Hawkeye" 2
+		"Rainmaker"
+		"Hailstorm"
+		"Gunboat"
+		"Modified Gunboat"
+	variant 1
+		"Supercarrier"
+		"Lance" 10
+		"Combat Drone" 10
+		"Supercruiser"
+		"Combat Drone" 4
+		"Surveillance Drone" 2
+		"Frigate" 2
+		"Hawkeye" 2
+		"Rainmaker"
+		"Hailstorm"
+		"Gunboat"
+		"Modified Gunboat"
+	variant 1
+		"Cruiser"
+		"Combat Drone" 4
+		"Supercruiser"
+		"Combat Drone" 6
+		"Frigate" 2
+		"Hawkeye"
+		"Modified Gunboat" 2
+		"Hailstorm" 2
+	variant 3
+		"Cruiser (Optical)"
+		"Combat Drone" 4
+		"Supercruiser (Optical)"
+		"Combat Drone" 6
+		"Hawkeye (Optical)"
+		"Hailstorm"
+	variant 4
+		"Supercruiser (Optical)" 2
+		"Combat Drone" 12
+		"Modified Gunboat (Optical)" 2
+		"Hawkeye (Optical)"
+		"Hailstorm (Optical)"
+	variant 3
+		"Cruiser (Optical)" 2
+		"Combat Drone" 8
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)"
+		"Hailstorm (Optical)" 2
+	variant 2
+		"Carrier (Optical)"
+		"Lance" 8
+		"Combat Drone" 6
+		"Hawkeye (Optical)"
+		"Modified Gunboat (Optical)"
+	variant 1
+		"Carrier (Optical)"
+		"Lance" 8
+		"Combat Drone" 6
+		"Cruiser (Optical)"
+		"Combat Drone" 4
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)" 2
+		"Rainmaker"
+		"Hailstorm (Optical)"
+		"Gunboat (Optical)"
+		"Modified Gunboat (Optical)"
+	variant 1
+		"Supercarrier (Optical)"
+		"Lance" 10
+		"Combat Drone" 10
+		"Supercruiser (Optical)"
+		"Combat Drone" 4
+		"Surveillance Drone" 2
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)" 2
+		"Rainmaker"
+		"Hailstorm (Optical)"
+		"Gunboat (Optical)"
+		"Modified Gunboat (Optical)"
+	variant 1
+		"Cruiser (Optical)"
+		"Combat Drone" 4
+		"Supercruiser (Optical)"
+		"Combat Drone" 6
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)"
+		"Modified Gunboat (Optical)" 2
+		"Hailstorm (Optical)" 2
+
+fleet "EA Republic Logistics"
+	government "Republic"
+	names "republic capital"
+	fighters
+		names "republic fighter"
+	cargo 3
+	personality
+		heroic opportunistic
+	variant 19
+		"Auxiliary"
+		"Dropship" 2
+		"Lance" 2
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate"
+		"Gunboat" 2
+	variant 19
+		"Auxiliary"
+		"Dropship" 2
+		"Lance" 2
+		"Heavy Auxiliary"
+		"Lance" 4
+		"Hailstorm"
+		"Hawkeye"
+		"Modified Gunboat"
+	variant 19
+		"Auxiliary (Cargo)"
+		"Dropship" 2
+		"Lance" 2
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate"
+		"Gunboat" 2
+	variant 19
+		"Auxiliary (Transport)"
+		"Dropship" 2
+		"Lance" 2
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate"
+		"Gunboat" 2
+	variant 1
+		"Auxiliary (Cargo)" 3
+		"Dropship" 3
+		"Lance" 9
+		"Cruiser" 2
+		"Combat Drone" 8
+	variant 1
+		"Auxiliary (Transport)"
+		"Auxiliary (Cargo)"
+		"Auxiliary"
+		"Dropship" 6
+		"Lance" 6
+		"Cruiser" 2
+		"Combat Drone" 8
+	variant 1
+		"Auxiliary (Transport)" 3
+		"Dropship" 9
+		"Lance" 3
+		"Cruiser" 2
+		"Combat Drone" 8
+
+# Free Worlds Fleet Changes \fold
+event "EA Upgrade FW Fleets"
+	fleet "Large Militia"
+		add variant 18
+			"Bastion (Optical)"
+		add variant 11
+			"Osprey (Optical)"
+			"Fury"
+		add variant 6
+			"Osprey (Optical)"
+			"Fury (Missile)"
+		add variant 6
+			"Osprey (Optical)"
+			"Fury (Laser)"
+		add variant 10
+			"Argosy (Optical)"
+		add variant 8
+			"Bastion (Optical)"
+			"Osprey (Optical)"
+		add variant 5
+			"Bastion (Heavy)"
+			"Osprey (Optical)"
+		add variant 5
+			"Bastion (Laser)"
+			"Osprey (Optical)"
+		add variant 10
+			"Bastion (Optical)"
+			"Sparrow" 2
+		add variant 13
+			"Falcon (Optical)"
+		add variant 9
+			"Falcon (Optical)"
+			"Hawk" 2
+			"Sparrow" 3
+
+
+# \close
