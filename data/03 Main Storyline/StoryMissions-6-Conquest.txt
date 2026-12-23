@@ -475,6 +475,7 @@ mission `Endgame Alpha 6.2A.6.2`
 		event "EA Conquest Sargas"
 		conversation
 			`The planet Trinket has been heavily scarred by Alpha occupation, and with its economy it is not likely to recover quickly, since tourism will be largely nonexistent until other planets in the area rebuild as well. Trinket will go under control of the 9th Combat Group for logistical reasons. Return to Lichen.`
+				accept
 	on complete
 		payment 2000000
 		conversation
@@ -494,7 +495,8 @@ mission `Endgame Alpha 6.2B.2`
 	on offer
 		event "EA Battlezone Sargas"
 		conversation
-			`Immediately take off and jump towards Sargas to defeat the Alphas there.`
+			`Immediately take off and jump towards Sargas to defeat the Alphas there. (Take off, fleet should follow.)`
+				launch
 	npc kill
 		government "Alpha"
 		personality vindictive ramming daring target staying
@@ -503,7 +505,7 @@ mission `Endgame Alpha 6.2B.2`
 		fleet "Large Independent Alpha" 5
 		fleet "Large CCOR Alpha" 4
 		on destroy
-			dialog `All Alpha assets in this system have been destroyed. It is safe to land on Glaze`
+			dialog `All Alpha assets in this system have been destroyed. It is safe to land on Trinket`
 		system Sargas
 	npc
 		government "17th Combat Group"
@@ -519,9 +521,96 @@ mission `Endgame Alpha 6.2B.2`
 # 6.2B.3 Next Step is to go to Dschubba, take off and jump into Lesath (In Lesath, Independent fleet of heavy warships arrive to assist because Alphas are bad for business), wait for Rastaban and Girtab reinforcements to arrive, jump to Dschubba (not much fighting here, planet is mostly intact for some reason. During Genome missions, explain that the Sundrinker monks had discovered a neurotoxin that worked against Alphas, and had been sabotaging efforts to occupy the planet.)
 mission `Endgame Alpha 6.2B.3`
 	landing
-	source 
+	clearance
+	source Trinket
+	destination Sundrinker
+	name `Liberate Sundrinker`
+	description `Travel to the Dschubba system and destroy any Alphas there.`
+	to offer
+		has "Endgame Alpha 6.2B.2: done"
+	on offer
+		event "EA Conquest Sargas"
+		event "EA Battlezone Dschubba"
+		mark Lesath
+		conversation
+			`The planet Trinket has been heavily scarred by Alpha occupation, and with its economy it is not likely to recover quickly, since tourism will be largely nonexistent until other planets in the area rebuild as well. Trinket will go under control of the 9th Combat Group for logistical reasons. The next step is Dschubba. Take off and wait in the Lesath system for 9th Combat Group to arrive and assist. When they arrive, attack Dschubba.`
+				accept
+	npc
+		government "9th Combat Group"
+		personality heroic
+		system Rastaban
+		fleet "Large Republic" 2
+		fleet "Small Republic" 2
+		fleet "Large Militia" 1
+		fleet "Small Militia" 2
+		fleet "Large Independent" 1
+		on encounter
+			unmark Lesath
+			conversation
+				`The 9th Combat Group has arrived. You may proceed to Dschubba`
+	npc
+		government "17th Combat Group"
+		personality heroic unconstrained launching
+		fleet "Large Republic" 1
+		
+	npc kill
+		government "Alpha"
+		personality daring ramming vindictive target staying unconstrained
+		fleet "Alpha Variety" 5
+		system Dschubba
+		on destroy
+			dialog `You have destroyed all the Alpha ships defending Dschubba. It is now safe to land.`
+	on enter Dschubba
+		conversation
+			`While there is an Alpha force in Dschubba, it is smaller than originally expected, making your invasion fleet slightly overkill. Additionally, activity in-system does not appear to be focused around its planet like usual.`
+	
+			
+			
 # 6.2B.4 Jump towards Atria to battle there, planet is scorched, a bunch of the villages are destroyed, but the planet is retaken. Rastaban line manages to push through to help. 
-
+mission `Endgame Alpha 6.2B.4`
+	landing
+	clearance
+	source Sundrinker
+	destination Lichen
+	to offer
+		has "Endgame Alpha 6.2B.3: done"
+	on offer
+		event "EA Conquest Dschubba"
+		event "EA Battlezone Aldhibain"
+		event "EA Battlezone Atria"
+		conversation
+			`The surface of Sundrinker does not bear many marks of occupation, surprisingly. Your next target is Lichen in the Atria system. Attack there as soon as possible. At the same time, the 33rd Combat Group will be attacking Glaze.`
+	on complete
+		event "EA Conquest Aldhibain"
+		event "EA Conquest Atria"
+		conversation
+			`You successfully defeated Alpha ships in Atria. At the same time, the 33rd Combat Group took control of the Aldhibain system, but with heavy losses. Because of those losses, what was originally planned as a 33rd spearhead supported byt he 17th and 9th will now be led by your Combat Group, the 17th. A sizable fraction of Lichen has been scorched by fire, leaving it with signficantly less agricultural power than it once had.`
+	npc
+		government "Alpha"
+		personality daring vindictive ramming unconstrained staying
+		system Aldhibain
+		fleet "Alpha Variety" 5
+	npc
+		government "33rd Combat Group"
+		personality heroic staying
+		system Aldhibain
+		fleet "Large Republic" 3
+		fleet "Small Republic" 4
+		fleet "Large Militia" 3
+		fleet "Small Militia" 3
+		fleet "Large Independent" 2
+	npc
+		government "17th Combat Group"
+		personality heroic launching
+		fleet "Large Republic" 3
+		fleet "Small Republic" 3
+		fleet "Large Militia" 2
+	npc kill
+		government "Alpha"
+		personality daring ramming vindictive unconstrained target staying
+		fleet "Alpha Variety" 5
+		system Atria
+	
 # 6.3 Promotion to Rear Admiral, conquest of remaining federated systems Han, Alniyat, Antares, Graffias, Pherkad \fold
 
 # 6.3.1 Jump into Han to begin combat. Commander of Combat Group gets killed, you are ordered to take command. You retreat to Atria, where you get a field commission as an admiral. 
