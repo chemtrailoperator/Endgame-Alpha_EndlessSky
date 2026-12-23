@@ -52,7 +52,7 @@ mission `Endgame Alpha 6.1.2`
 			`	You were one of the last to arrive, and as soon as you finish squeezing into a small free area a Rear Admiral walks in and activates the holographic projector at the front. A map of the local star systems marked with enemy and allied fleets flickers to life. With the map as a backdrop he begins his briefing.`
 			`	"Welcome Captains, after takeoff, all ships should jump with all possible expedition to Sabik. Don't worry about maintaining tight formations, we are too varied a force to be expedient in that regard. Stick near other ships like yourself, and fight in the way most comfortable to you. They should be ready for us in Sabik, so we will then jump to Kornephoros with the Longjump unit. At the same time, the 17th Combat Group will attack from Wei. During combat, try to push Alpha ships toward Clink, rather than Deep, to minimize casualties. Please refer to your operations orders for more details. I know there is more to be said, and we could all use better intelligence, but we don't have the time, or space, for a proper briefing." He stops abruptly and shuts down the projector.`
 			`	As you leave with the rest of the pilots, he motions you over.`
-			`	"Captain <last>, since you just got here I have a little more information for you. For now, you will be leading a small fleet of independent leaders in the attack group."`
+			`	"Captain <last>, since you just got here I have a little more information for you. For now, you will be leading a small fleet of independent leaders in the attack group. This will probably be a temporary position, and I understand that fighting alongside these volunteers can be tricky. Nonetheless, please treat this command with the respect it deserves."`
 			label questions
 			choice
 				`	"Why is Kornephoros the target?"`
@@ -62,7 +62,7 @@ mission `Endgame Alpha 6.1.2`
 				`	"No questions, sir. I'll be ready to go shortly."`
 					accept
 				`	"Actually, I want to be done with all of this."`
-			`	The Rear Admiral sighs. "Very well, Captain, that is your right. However I will ask you to leave my ship.`
+			`	The Rear Admiral sighs. "Very well, Captain, that is your right. However I will ask you to leave my ship immediately.`
 				decline
 			label korn
 			action
@@ -153,9 +153,43 @@ mission `Endgame Alpha 6.1.3`
 	on offer
 		event "EA Conquest Kornephoros"
 		conversation
-			`Normally Spaceport Control would guide you into the atmosphere, but this time you enter at the coordinates given to you by the spaceborne targeting relays, a suite of Navy equipment you are not familiar with. After you have deccelerated enough that the air around your ship is no longer a plasma, a broadcast from the group commander reaches you.`
-			`	"Good work in space, but our job isn't done. We are receiving news that the Alphas maintained a significant ground troop presence on this planet for their brief stay here. Commanders, take your groups to your designated locations. Any areas where there are friendly troops or known survivors have special instructions included. Captains Truxvy, <last>, Beryl; your locations are confirmed to be exclusively hostile. Do whatever you please."`
-			`-Go to Deep to participate in briefings and planning.`
+			`Normally Spaceport Control would guide you into the atmosphere, but this time you enter at the coordinates given to you by the spaceborne targeting relays, a suite of Navy equipment you are not familiar with. The atmosphere is very thin, but it is still thick enough to make a plasma at high speeds strong enough to disrupt your short range communications instruments. After you have deccelerated enough that the air around your ship is no longer glowing, a broadcast from the group commander reaches you.`
+			`	"Good work in space, but our job isn't done. We are receiving news that the Alphas maintained a significant ground troop presence on this planet for their brief stay here. They preferred the larger available areas on this planet for troop staging. Commanders, take your groups to your designated locations. Any areas where there are friendly troops or known survivors have special instructions included. Captains Truxvy, <last>, Beryl; your locations are confirmed to be exclusively hostile. Do whatever you please. Once you've eliminated all threats, return to the rendesvous area at the Mining Coordination Center."`
+			`	You continue your steep descent into the lower layers of the atmosphere. There are already plumes of dust and smoke in a few locations in your assigned zone. As you come within 10,000 meters of the surface your short range targeting matrix blinks to life. It shows a concentration of troops to the north, a large group of armored surface units to the east, and a small mining encampment immediately underneath you.`
+			label options
+			choice
+				`	(Fly towards the troops.)`
+					goto troops
+					to display
+						not "ea 6.1.3 choices - troops"
+				`	(Descend to the encampment.)`
+					goto camp
+					to display
+						not "ea 6.1.3 choices - camp"
+				`	(Fly towards the armored units.)`
+					goto armor
+					to display
+						not "ea 6.1.3 choices - armor"
+				`	(Head back to the Mining Coordination Center.)`
+			`	you make it back woohoo` 
+			`	but you didn't do your job bruh.`
+				to display
+					or
+						not "ea 6.1.3 choices - troops"
+						not "ea 6.1.3 choices - camp"
+						not "ea 6.1.3 choices - armor"
+			
+			label troops
+			`	blah`
+			goto options
+			label camp
+			`	other blah`
+			goto options
+			label armor
+			`	another blah`
+			goto options
+			
+			`- anyways go to Deep to participate in briefings and planning.`
 				accept
 	on complete
 # After liberating Kornephoros, land on Deep (add flavor of very messy, generally f*cked up planet) to start setting up a FOB, told that Republic will not use Nuclear weapons except on assured Alpha-only targets, not on inhabited areas. (mention replacing New Argentina for tactical command, need short hyperjump distance for couriers since relays no longer work anyway.) You are assigned to a 17th Combat Group consisting of a mix of Republic, Free Worlds, and a few independent ships, your specific unit is different from the one you had previously, with mostly Republic assets. Told that forces have regrouped and have been reinforced, intend to push forward to press as much advantage as possible, comment that Alpha forces are disorganized and fighting with each other, but just about every ship in the system will take off if an invasion fleet. appears Choose between Aldhibain or Sargas as the next target
