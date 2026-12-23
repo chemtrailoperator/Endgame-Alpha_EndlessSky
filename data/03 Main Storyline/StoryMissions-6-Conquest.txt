@@ -610,7 +610,9 @@ mission `Endgame Alpha 6.2B.4`
 		personality daring ramming vindictive unconstrained target staying
 		fleet "Alpha Variety" 5
 		system Atria
-	
+		on destroy
+			dialog `It is now safe to land on Lichen.`
+			
 # 6.3 Promotion to Rear Admiral, conquest of remaining federated systems Han, Alniyat, Antares, Graffias, Pherkad \fold
 
 # 6.3.1 Jump into Han to begin combat. Commander of Combat Group gets killed, you are ordered to take command. You retreat to Atria, where you get a field commission as an admiral. 
