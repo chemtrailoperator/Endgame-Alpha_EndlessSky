@@ -202,6 +202,7 @@ mission `Endgame Alpha 6.1.3`
 				`	"Hold your fire and get out of this dust."`
 					goto outofdust
 				`	"Fire at will if you can get a read on the cold spots."`
+			`	A series of various affirmatives come over the radio, and then the world outside lights up. All around your ship are hazy flashes of light and silhouettes of ships. You join in with your own ship and the barrage continues until every inch of the surface below you has been hit. All the energy being deposited below you drives turbulent updrafts that rock your ship violently. You increase your speed to get out of them, and your ship's buffeting smooths out.
 			label clearing
 			
 			label outofdust
