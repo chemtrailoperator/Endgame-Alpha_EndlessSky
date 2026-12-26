@@ -182,10 +182,29 @@ mission `Endgame Alpha 6.1.3`
 			label troops
 			`	You send your little group of ships speeding north to the troop concentration. Your equipment indicates that there are a few hundred organic heat sources ahead, some hidden behind rocks, others standing in the open.`
 			choice
-				`	(Attack from high level.)`
-					goto troophigh
 				`	(Dive down and strafe.)`
-			`	`
+					goto trooplow
+				`	(Attack from high level.)`
+			`	A few small portable anti-ship weapons that sputter out before they reach your altitude prove your choice a wise one. Your fleet opens fire immediately. The impacts of missiles, lasers, and heavy guns quickly reduce the area to nothing more than a glowing field on your thermal scanners, and plumes of dust obscure your view of the targets.`
+				goto dusty
+			label trooplow
+			`	Your fleet follows you in your steep dive towards the ground troops. A few small portable anti-ship weapons fly upwards when you begin your dive, but they don't do any significant damage. As your altitude steadily drops your fleet opens fire immediately. The impacts of missiles, lasers, and heavy guns quickly reduce the area to nothing more than a glowing field on your thermal scanners, and plumes of dust shoot up in front of your ship, obscuring your targets and your flight path.`
+			label dusty
+			choice
+				`	(Pull back and wait for the dust to clear.)`
+					goto clearing
+				`	(Fly into the dust plumes.)`
+			`	You enter the plumes at a speed higher than would probably be prudent, but your avionics inform you that you are well clear of any terrain features. The plumes did not look to be very thick from the outside, but from the inside they are thicker than any cloud on any world. Your radar begins displaying strange readings, and the greyness outside becomes steadily darker. You deccelerate into a near hover and begin to see what can be done about your mission.`
+			`	Outside in the darkness there is a series of short purple and blue flashes. A few of the less wary captains are shooting again. Your radio sounds the receiving tone, and a crackling distorted but still intelligible voice is broadcasted.`
+			`	"I can't see anything, but my instruments say we are right above them, or at least where they were. My thermal scanners are muddled by all this dust, but I can still get a clear enough picture to see what isn't red hot. I've been shooting at anywhere that hasn't been shot already. We don't need to see them to kill them. All we have to do is reduce this whole area to slag."`
+			`	The transmission cuts off with the quick triple beep of a Tarazed ship. A light blinks on your instrument panel that indicates your shields are now taking some damage from the heavier dust particles.`
+			choice
+				`	"Hold your fire and get out of this dust."`
+					goto outofdust
+				`	"Fire at will if you can get a read on the cold spots."`
+			label clearing
+			
+			label outofdust
 			label troopsend
 			action
 				set "ea 6.1.3 choices - troops"
