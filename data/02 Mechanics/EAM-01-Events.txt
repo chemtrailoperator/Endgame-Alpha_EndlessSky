@@ -152,7 +152,7 @@ event "EA Restore Geminus"
 		security 0.9
 		tribute 4800
 			threshold 7500
-			fleet "Large Republic" 18
+			fleet "EA LoB Republic" 18
 
 event "EA Lasers Geminus"
 	planet Geminus
@@ -2234,6 +2234,70 @@ event "EA Battlezone Sargas"
 		remove fleet "Small Southern Pirates"
 		remove fleet "Large Southern Pirates"
 
+event "EA Battlezone Han"
+	system Han
+		remove fleet "Int Single Alpa FI"
+		remove fleet "Small Single Alpha FI"
+		remove fleet "Medium Single Alpha FI"
+		remove fleet "Large Single Alpha FI"
+		remove fleet "Int Single Alpha FII"
+		remove fleet "Small Single Alpha FII"
+		remove fleet "Medium Single Alpha FII"
+		remove fleet "Large Single Alpha FII"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
+
+event "EA Battlezone Alniyat"
+	system Alniyat
+		remove fleet "Int Single Alpa FI"
+		remove fleet "Small Single Alpha FI"
+		remove fleet "Medium Single Alpha FI"
+		remove fleet "Large Single Alpha FI"
+		remove fleet "Int Single Alpha FII"
+		remove fleet "Small Single Alpha FII"
+		remove fleet "Medium Single Alpha FII"
+		remove fleet "Large Single Alpha FII"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
+
+event "EA Battlezone Antares"
+	system Antares
+		remove fleet "Int Single Alpa FI"
+		remove fleet "Small Single Alpha FI"
+		remove fleet "Medium Single Alpha FI"
+		remove fleet "Large Single Alpha FI"
+		remove fleet "Int Single Alpha FII"
+		remove fleet "Small Single Alpha FII"
+		remove fleet "Medium Single Alpha FII"
+		remove fleet "Large Single Alpha FII"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
+
+event "EA Battlezone Graffias"
+	system Graffias
+		remove fleet "Int Single Alpa FI"
+		remove fleet "Small Single Alpha FI"
+		remove fleet "Medium Single Alpha FI"
+		remove fleet "Large Single Alpha FI"
+		remove fleet "Int Single Alpha FII"
+		remove fleet "Small Single Alpha FII"
+		remove fleet "Medium Single Alpha FII"
+		remove fleet "Large Single Alpha FII"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
+
+event "EA Battlezone Pherkad"
+	system Pherkad
+		remove fleet "Int Single Alpa FI"
+		remove fleet "Small Single Alpha FI"
+		remove fleet "Medium Single Alpha FI"
+		remove fleet "Large Single Alpha FI"
+		remove fleet "Int Single Alpha FII"
+		remove fleet "Small Single Alpha FII"
+		remove fleet "Medium Single Alpha FII"
+		remove fleet "Large Single Alpha FII"
+		remove fleet "Small Southern Pirates"
+		remove fleet "Large Southern Pirates"
 
 
 # System Conquest Retaken, Alphas Active \fold
