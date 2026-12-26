@@ -2629,6 +2629,337 @@ fleet "Marauder fleet X Alpha"
 		
 
 	
+# Modified Battle Fleets \fold
+fleet "Mod Small Republic"
+	government "Republic"
+	names "republic small"
+	cargo 0
+	personality
+		heroic opportunistic
+	variant 6
+		"Rainmaker"
+		"Hailstorm"
+		"Modified Gunboat"
+	variant 5
+		"Modified Gunboat"
+		"Rainmaker"
+	variant 4 
+		"Modified Gunboat"
+		"Gunboat"
+	variant 5
+		"Frigate"
+		"Hailstorm"
+		"Hawkeye"
+	variant 3
+		"Gunboat"
+		"Hailstorm"
+	variant 4
+		"Modified Gunboat"
+	variant 4
+		"Hailstorm"
+	variant 9
+		"Rainmaker"
+		"Hailstorm (Optical)"
+		"Modified Gunboat (Optical)"
+	variant 8
+		"Modified Gunboat (Optical)"
+		"Rainmaker"
+	variant 6
+		"Frigate (Optical)"
+		"Rainmaker"
+	variant 6 
+		"Modified Gunboat (Optical)"
+		"Gunboat (Optical)"
+	variant 8
+		"Frigate (Optical)"
+		"Hailstorm (Optical)"
+		"Hawkeye (Optical)"
+	variant 5
+		"Gunboat (Optical)"
+		"Hailstorm (Optical)"
+	variant 9
+		"Gunboat (Optical)"
+	variant 6
+		"Modified Gunboat (Optical)"
+	variant 6
+		"Hailstorm (Optical)"
+			
+fleet "Mod Large Republic"
+	government "Republic"
+	names "republic capital"
+	cargo 0
+	personality heroic opportunistic
+	variant 5
+		"Frigate" 2
+		"Hailstorm"
+		"Gunboat"
+	variant 4
+		"Supercruiser"
+		"Combat Drone" 6
+		"Modified Gunboat"
+	variant 2
+		"Carrier"
+		"Lance" 8
+		"Combat Drone" 6
+		"Hawkeye"
+		"Modified Gunboat"
+	variant 1
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate" 2
+		"Hawkeye"
+	variant 1
+		"Frigate"
+		"Rainmaker" 2
+		"Gunboat"
+		"Modified Gunboat" 2
+	variant 8
+		"Frigate (Optical)" 2
+		"Hailstorm (Optical)"
+		"Gunboat (Optical)"
+	variant 5
+		"Cruiser (Optical)"
+		"Combat Drone (Optical)" 4
+	variant 6
+		"Supercruiser (Optical)"
+		"Combat Drone (Optical)" 6
+		"Modified Gunboat (Optical)"
+	variant 5
+		"Cruiser (Optical)"
+		"Combat Drone (Optical)" 4
+		"Frigate (Optical)"
+		"Rainmaker (Optical)"
+	variant 3
+		"Carrier (Optical)"
+		"Lance (Optical)" 8
+		"Combat Drone (Optical)" 6
+		"Hawkeye (Optical)"
+		"Modified Gunboat (Optical)"
+	variant 2
+		"Cruiser (Optical)"
+		"Combat Drone (Optical)" 4
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)"
+	variant 2
+		"Frigate (Optical)"
+		"Rainmaker (Optical)" 2
+		"Gunboat (Optical)"
+		"Modified Gunboat (Optical)" 2
+
+fleet "Mod Republic Logistics"
+	government "Republic"
+	names "republic capital"
+	personality heroic opportunistic
+	variant 5
+		"Auxiliary (Optical)"
+	variant 3
+		"Auxiliary (Optical)" 2
+	variant 1
+		"Auxiliary (Optical)" 3
+	variant 6
+		"Heavy Auxiliary (Optical)"
+	variant 3
+		"Auxiliary (Optical)"
+		"Heavy Auxiliary"
+	variant 1
+		"Auxiliary (Optical)"
+		"Heavy Auxiliary" 2
+	variant 3
+		"Escape Ship"
+	variant 3
+		"Escape Ship (Optical)"
+	variant 3
+		"Heavy Auxiliary"
+
+fleet "EA LoB Republic"
+	government "Republic"
+	names "republic capital"
+	fighters
+		names "republic fighter"
+	cargo 0
+	personality
+		heroic opportunistic
+	variant 3
+		"Cruiser"
+		"Combat Drone" 4
+		"Supercruiser"
+		"Combat Drone" 6
+		"Hawkeye"
+		"Hailstorm"
+	variant 4
+		"Supercruiser" 2
+		"Combat Drone" 12
+		"Modified Gunboat" 2
+		"Hawkeye"
+		"Hailstorm"
+	variant 3
+		"Cruiser" 2
+		"Combat Drone" 8
+		"Frigate" 2
+		"Hawkeye"
+		"Hailstorm" 2
+	variant 2
+		"Carrier"
+		"Lance" 8
+		"Combat Drone" 6
+		"Hawkeye"
+		"Modified Gunboat"
+	variant 1
+		"Carrier"
+		"Lance" 8
+		"Combat Drone" 6
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate" 2
+		"Hawkeye" 2
+		"Rainmaker"
+		"Hailstorm"
+		"Gunboat"
+		"Modified Gunboat"
+	variant 1
+		"Supercarrier"
+		"Lance" 10
+		"Combat Drone" 10
+		"Supercruiser"
+		"Combat Drone" 4
+		"Surveillance Drone" 2
+		"Frigate" 2
+		"Hawkeye" 2
+		"Rainmaker"
+		"Hailstorm"
+		"Gunboat"
+		"Modified Gunboat"
+	variant 1
+		"Cruiser"
+		"Combat Drone" 4
+		"Supercruiser"
+		"Combat Drone" 6
+		"Frigate" 2
+		"Hawkeye"
+		"Modified Gunboat" 2
+		"Hailstorm" 2
+	variant 3
+		"Cruiser (Optical)"
+		"Combat Drone" 4
+		"Supercruiser (Optical)"
+		"Combat Drone" 6
+		"Hawkeye (Optical)"
+		"Hailstorm"
+	variant 4
+		"Supercruiser (Optical)" 2
+		"Combat Drone" 12
+		"Modified Gunboat (Optical)" 2
+		"Hawkeye (Optical)"
+		"Hailstorm (Optical)"
+	variant 3
+		"Cruiser (Optical)" 2
+		"Combat Drone" 8
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)"
+		"Hailstorm (Optical)" 2
+	variant 2
+		"Carrier (Optical)"
+		"Lance" 8
+		"Combat Drone" 6
+		"Hawkeye (Optical)"
+		"Modified Gunboat (Optical)"
+	variant 1
+		"Carrier (Optical)"
+		"Lance" 8
+		"Combat Drone" 6
+		"Cruiser (Optical)"
+		"Combat Drone" 4
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)" 2
+		"Rainmaker"
+		"Hailstorm (Optical)"
+		"Gunboat (Optical)"
+		"Modified Gunboat (Optical)"
+	variant 1
+		"Supercarrier (Optical)"
+		"Lance" 10
+		"Combat Drone" 10
+		"Supercruiser (Optical)"
+		"Combat Drone" 4
+		"Surveillance Drone" 2
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)" 2
+		"Rainmaker"
+		"Hailstorm (Optical)"
+		"Gunboat (Optical)"
+		"Modified Gunboat (Optical)"
+	variant 1
+		"Cruiser (Optical)"
+		"Combat Drone" 4
+		"Supercruiser (Optical)"
+		"Combat Drone" 6
+		"Frigate (Optical)" 2
+		"Hawkeye (Optical)"
+		"Modified Gunboat (Optical)" 2
+		"Hailstorm (Optical)" 2
+
+fleet "EA Republic Logistics"
+	government "Republic"
+	names "republic capital"
+	fighters
+		names "republic fighter"
+	cargo 3
+	personality
+		heroic opportunistic
+	variant 19
+		"Auxiliary"
+		"Dropship" 2
+		"Lance" 2
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate"
+		"Gunboat" 2
+	variant 19
+		"Auxiliary"
+		"Dropship" 2
+		"Lance" 2
+		"Heavy Auxiliary"
+		"Lance" 4
+		"Hailstorm"
+		"Hawkeye"
+		"Modified Gunboat"
+	variant 19
+		"Auxiliary (Cargo)"
+		"Dropship" 2
+		"Lance" 2
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate"
+		"Gunboat" 2
+	variant 19
+		"Auxiliary (Transport)"
+		"Dropship" 2
+		"Lance" 2
+		"Cruiser"
+		"Combat Drone" 4
+		"Frigate"
+		"Gunboat" 2
+	variant 1
+		"Auxiliary (Cargo)" 3
+		"Dropship" 3
+		"Lance" 9
+		"Cruiser" 2
+		"Combat Drone" 8
+	variant 1
+		"Auxiliary (Transport)"
+		"Auxiliary (Cargo)"
+		"Auxiliary"
+		"Dropship" 6
+		"Lance" 6
+		"Cruiser" 2
+		"Combat Drone" 8
+	variant 1
+		"Auxiliary (Transport)" 3
+		"Dropship" 9
+		"Lance" 3
+		"Cruiser" 2
+		"Combat Drone" 8
+
 # Misc \fold
 
 fleet "Syndicate Black Program"
