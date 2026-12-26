@@ -429,8 +429,8 @@ mission `Endgame Alpha 5.3.3`
 			`	There are no written orders, but you are informed an hour later that the data for the lasers has been loaded onto the <flagship>.`
 				accept
 	on stopover
-		event "EA Lasers Combat Groups" 4
-		event "EA Modified Combat Groups" 5
+		event "EA Lasers Combat Groups" 8
+		event "EA Modified Combat Groups" 10
 		event "EA Modified Geminus" 3
 		conversation
 			`You deliver the data chips to the Free Worlds military base. After looking through them, they tell you that Southbound shipyards will have production capability for the lasers soon, as well as a variety of Navy technology included in the data.`
