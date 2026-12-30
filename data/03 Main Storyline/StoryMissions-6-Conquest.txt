@@ -698,7 +698,7 @@ mission `Endgame Alpha 6.2B.4`
 
 # 6.3.4 Move 17th Combat Group to Alniyat to meet up with 33rd
 
-# 6.3.5 Decide which Combat Group attacks Graffias and Antares. Record decision for wrap-up diplomacy missions (mark target system, fail 6.3.5 when battle is complete)
+# 6.3.5 Decide which Combat Group attacks Graffias and Antares. 17th will attack based on decision, 33rd will attack the other one. Record decision for wrap-up diplomacy missions (mark target system, fail 6.3.5 when battle is complete)
 
 # 6.3.6A.1 After landing on Graffias, you find that the Alphas did not have a very strong presence in the system itself, but were heavily dug-in on the surface. Some of the Combat Group stays behind to maintain security, and you are requested to command part of a detachment returning to republic space to bring supplies to Graffias. Include escape ships and heavy auxiliaries. Destination Alioth because the supplies will meet you halfway. 
 

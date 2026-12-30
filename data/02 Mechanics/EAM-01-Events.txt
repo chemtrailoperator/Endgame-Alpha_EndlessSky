@@ -2419,7 +2419,87 @@ event `EA Conquest Alniyat`
 	planet Twinstar
 		government "33rd Combat Group"
 		attributes "martial law" "post-alpha"
-		add description
+		add description `When the Alphas invaded the planet, they dealt significant damage to the formidable military facilities.`
+		add description `Twinstar is currently under martial law.`
+		
+event `EA Conquest Pherkad`
+	system Pherkad
+		government "33rd Combat Group"
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Solace"
+	planet Solace
+		government "33rd Combat Group"
+		attributes "martial law" "post-alpha"
+		add description `When the Alphas invaded the planet, they dealt significant damage to the formidable military facilities and large Delta V operations centers.`
+		add description `Solace is currently under martial law.`
+	
+event `EA Conquest Graffias`
+	system Graffias
+		government `17th Combat Group`
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Poisonwood"
+	planet Poisonwood
+		government `17th Combat Group`
+		attributes "martial law" "post-alpha"
+		add description `The marks of Alpha occupation are present in the greatly reduced population and huge number of missing persons currently being searched for.`
+	system Antares
+		government `33rd Combat Group`
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Bloodsea"
+	planet Bloodsea
+		government `33rd Combat Group`
+		attributes "martial law" "post-alpha"
+		add description `That air of respectability was changed to strict order when martial law was activated.`
+		
+event `EA Conquest Antares`
+	system Graffias
+		government `33rd Combat Group`
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: poisonwood"
+	planet Poisonwood
+		government `33rd Combat Group`
+		attributes "martial law" "post-alpha"
+		add description `The marks of Alpha occupation are present in the greatly reduced population and huge number of missing persons currently being searched for.`
+		
+	system Antares
+		government `17th Combat Group`
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Bloodsea"
+	planet Bloodsea
+		government `17th Combat Group`
+		attributes "martial law" "post-alpha"
+		add description `That air of respectability was changed to strict order when martial law was activated.`	
+
 # System Back-To-Normal \fold
 
 # Martial Law Behaviors
