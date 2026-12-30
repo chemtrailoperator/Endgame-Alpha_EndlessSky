@@ -2438,7 +2438,9 @@ event `EA Conquest Pherkad`
 		attributes "martial law" "post-alpha"
 		add description `When the Alphas invaded the planet, they dealt significant damage to the formidable military facilities and large Delta V operations centers.`
 		add description `Solace is currently under martial law.`
-	
+
+# 6.3 Storyline offers options to attack Graffias or Antares with your Combat Group. In either case, the 33rd will attack and capture the other system.
+
 event `EA Conquest Graffias`
 	system Graffias
 		government `17th Combat Group`
