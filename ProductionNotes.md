@@ -10,6 +10,7 @@ People:
 Admiral Alzaga
 Minor People:
 Joseph Byers
+Steven Caine
 
 Alpha Effected Systems:
 	Belenos
@@ -79,6 +80,10 @@ New Outfits:
 	Mysterious Goo
 	Alpha Genome
 	(Delta Genome)
+	Large Lasing Generator
+	Small Lasing Generator
+	IR Optical Laser
+	UV Optical Laser
 	
 New Ships:
 	Hailstorm

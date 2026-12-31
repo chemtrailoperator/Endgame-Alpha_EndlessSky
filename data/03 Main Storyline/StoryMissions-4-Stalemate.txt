@@ -1314,8 +1314,8 @@ mission "Endgame Alpha M4.5.2"
 		personality heroic escort unrestricted unconstrained
 		on destroy
 			dialog phrase "EA manned destroyed"
-			set "EA M4.5.2 R.N.S. Suribachi destroyed"
-		ship "Cruiser" "R.N.S. Suribachi"
+			set "EA M4.5.2 R.N.S. Iwo Jima destroyed"
+		ship "Cruiser" "R.N.S. Iwo Jima"
 	npc
 		government "17th Combat Group"
 		personality heroic escort unrestricted unconstrained

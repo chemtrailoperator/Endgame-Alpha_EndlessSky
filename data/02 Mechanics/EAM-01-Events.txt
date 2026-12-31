@@ -204,6 +204,143 @@ event "EA Modified Combat Groups"
 event "EA Elite Geminus"
 	planet Geminus
 		add shipyard "Navy Endgame Elite"
+		
+event "EA Republic Endgame Upgrade"
+	planet Glaze
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "New Argentina"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Longjump
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Zug
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Clark
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "New Iceland"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "New Tibet"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "Dancer"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "New Portland"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "Harmony"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Sundrinker
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Trinket
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Lichen
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Deep
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	
+	
+	
+	
 
 # Republic Martial Law \fold
 event "EA Republic Martial Law"
@@ -2388,7 +2525,120 @@ event `EA Conquest Sargas`
 		government "9th Combat Group"
 		attributes "martial law" "post-alpha"
 		add description `Almost all of the economy of Trinket was destroyed during Alpha occupation, and it is not likely to heal quickly, since tourism will not restart until other services are available elsewhere.`
+	
+event `EA Conquest Han`
+	system Han
+		government "17th Combat Group"
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Darkstone"
+	planet Darkstone
+		government "17th Combat Group"
+		attributes "martial law" "post-alpha"
+		add description `Darkstone is currently under martial law. The lax attitude toward pirates and governments disappeared in the face of inhuman occupation, and a large number of destroyed ships now hide beneath the waves.`
+	
+event `EA Conquest Alniyat`
+	system Alniyat
+		government "33rd Combat Group"
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Twinstar"
+	planet Twinstar
+		government "33rd Combat Group"
+		attributes "martial law" "post-alpha"
+		add description `When the Alphas invaded the planet, they dealt significant damage to the formidable military facilities.`
+		add description `Twinstar is currently under martial law.`
 		
+event `EA Conquest Pherkad`
+	system Pherkad
+		government "33rd Combat Group"
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Solace"
+	planet Solace
+		government "33rd Combat Group"
+		attributes "martial law" "post-alpha"
+		add description `When the Alphas invaded the planet, they dealt significant damage to the formidable military facilities and large Delta V operations centers.`
+		add description `Solace is currently under martial law.`
+
+# 6.3 Storyline offers options to attack Graffias or Antares with your Combat Group. In either case, the 33rd will attack and capture the other system.
+
+event `EA Conquest Graffias`
+	system Graffias
+		government `17th Combat Group`
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Poisonwood"
+	planet Poisonwood
+		government `17th Combat Group`
+		attributes "martial law" "post-alpha"
+		add description `The marks of Alpha occupation are present in the greatly reduced population and huge number of missing persons currently being searched for.`
+	system Antares
+		government `33rd Combat Group`
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Bloodsea"
+	planet Bloodsea
+		government `33rd Combat Group`
+		attributes "martial law" "post-alpha"
+		add description `That air of respectability was changed to strict order when martial law was activated.`
+		
+event `EA Conquest Antares`
+	system Graffias
+		government `33rd Combat Group`
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: poisonwood"
+	planet Poisonwood
+		government `33rd Combat Group`
+		attributes "martial law" "post-alpha"
+		add description `The marks of Alpha occupation are present in the greatly reduced population and huge number of missing persons currently being searched for.`
+		
+	system Antares
+		government `17th Combat Group`
+		fleet "Republic Logistics" 500
+		fleet "Large Republic" 1000
+		fleet "Large Militia" 1100
+		fleet "Large Southern Merchants" 900
+		fleet "Small Republic" 700
+		fleet "Small Militia" 600
+		fleet "Alpha Variety" 3000
+	clear "tribute: Bloodsea"
+	planet Bloodsea
+		government `17th Combat Group`
+		attributes "martial law" "post-alpha"
+		add description `That air of respectability was changed to strict order when martial law was activated.`	
+
 # System Back-To-Normal \fold
 
 # Martial Law Behaviors
