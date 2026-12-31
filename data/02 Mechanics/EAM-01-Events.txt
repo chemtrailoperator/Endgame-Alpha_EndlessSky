@@ -204,6 +204,143 @@ event "EA Modified Combat Groups"
 event "EA Elite Geminus"
 	planet Geminus
 		add shipyard "Navy Endgame Elite"
+		
+event "EA Republic Endgame Upgrade"
+	planet Glaze
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "New Argentina"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Longjump
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Zug
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Clark
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "New Iceland"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "New Tibet"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "Dancer"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "New Portland"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet "Harmony"
+		
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Navy Clothing"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Sundrinker
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Trinket
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Lichen
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	planet Deep
+		
+		add shipyard "Navy Endgame Basics"
+		add outfitter "Navy Clothing"
+		add shipyard "Navy Endgame Advanced"
+		add outfitter "Common Outfits"
+		add outfitter "Human Lasers"
+		add outfitter "Ammo North"
+		add outfitter "Ammo South"
+		add outfitter "Central Outfits Expansion"
+	
+	
+	
+	
 
 # Republic Martial Law \fold
 event "EA Republic Martial Law"
