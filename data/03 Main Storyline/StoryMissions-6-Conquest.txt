@@ -736,13 +736,13 @@ mission `Endgame Alpha 6.3.2`
 	on offer
 		event "EA navy commission rear admiral"
 		conversation
-			`The spaceport is noticably more quiet and solemn when you land. Apparently your news of the destroyed commander did not go over very well to say the least. You are told to wait in your ship.`
-			`You are met by an adjutant wearing an AJTF command patch. He gives you a data pad. "My deepest sorrow for the passing of Admiral Caine, sir, but I will also congratualte you on your promotion, Admiral."`
+			`The spaceport is noticeably more quiet and solemn when you land. Apparently your news of the destroyed commander did not go over very well to say the least. You are told to wait in your ship.`
+			`You are met by an adjutant wearing an AJTF command patch. He gives you a data pad. "My deepest sorrow for the passing of Admiral Caine, sir, but I will also congratulate you on your promotion, Admiral."`
 			`The data pad says:`
 			`	Field Promotion Order 2103, <current date>`
 			`	To the attention of 17CG, AJTF, Current Location: Lichen`
 			`		Effective immediately, <first> <last> shall assume the field rank of Rear Admiral and is hereby required and directed to take command of 17th Combat Group, Alpha Joint Task Force.`
-			`	A subscript in tiny print reads that you now hold all priviliges of the Rear Admiral rank, as well as logistical control over 17CG. However, after martial law is deactivated, you will have to attend the usual confirmation hearings for an Admiral in the Republic Navy.`
+			`	A subscript in tiny print reads that you now hold all privileges of the Rear Admiral rank, as well as logistical control over 17CG. However, after martial law is deactivated, you will have to attend the usual confirmation hearings for an Admiral in the Republic Navy.`
 			`	Another message in the data pad states that a large combat and logistics fleet of new warships and technology is en route. Take off and wait for them in-system.`
 				launch
 	npc accompany
@@ -768,7 +768,11 @@ mission `Endgame Alpha 6.3.2`
 			
 # 6.3.3 Invasion Combat Group jumps into Han reinforced with new navy systems including laser-equipped variants of all of the ships. At the same time, 33rd Combat Group attacks Alniyat at the same time, cutting off major interference.
 # Capture Han and Alniyat when you land successfully
-
+mission `Endgame Alpha 6.3.3`
+	infiltrating
+	priority
+	name `Attack Han`
+	description `Liberate Darkstone in the Han system from Alpha control.`
 # 6.3.4 Move 17th Combat Group to Alniyat to meet up with 33rd
 
 # 6.3.5 Decide which Combat Group attacks Graffias and Antares. 17th will attack based on decision, 33rd will attack the other one. Record decision for wrap-up diplomacy missions (mark target system, fail 6.3.5 when battle is complete)
