@@ -559,7 +559,7 @@ mission `Endgame Alpha 6.2A.6.2`
 # 6.2B.2 Take off and jump towards Sargas, big battle, support fleets jump from Rastaban and Girtab (Add note about how they are coordinating through the blackout by using couriers) Land on Trinket.
 mission `Endgame Alpha 6.2B.2`
 	landing
-	clearance
+	infiltrating
 	source Deep
 	destination Trinket
 	name `Liberate Trinket`
@@ -728,8 +728,44 @@ mission `Endgame Alpha 6.3.1`
 mission `Endgame Alpha 6.3.2`
 	landing
 	name `Reinforce 17CG`
-	description `Take off and wait in-system for a reinforcements and logistics fleet to arrive.`
-
+	description `Wait in-system for a reinforcements and logistics fleet to arrive.`
+	source Lichen
+	destination Lichen
+	to offer
+		has "Endgame Alpha 6.3.1: done"
+	on offer
+		event "EA navy commission rear admiral"
+		conversation
+			`The spaceport is noticably more quiet and solemn when you land. Apparently your news of the destroyed commander did not go over very well to say the least. You are told to wait in your ship.`
+			`You are met by an adjutant wearing an AJTF command patch. He gives you a data pad. "My deepest sorrow for the passing of Admiral Caine, sir, but I will also congratualte you on your promotion, Admiral."`
+			`The data pad says:`
+			`	Field Promotion Order 2103, <current date>`
+			`	To the attention of 17CG, AJTF, Current Location: Lichen`
+			`		Effective immediately, <first> <last> shall assume the field rank of Rear Admiral and is hereby required and directed to take command of 17th Combat Group, Alpha Joint Task Force.`
+			`	A subscript in tiny print reads that you now hold all priviliges of the Rear Admiral rank, as well as logistical control over 17CG. However, after martial law is deactivated, you will have to attend the usual confirmation hearings for an Admiral in the Republic Navy.`
+			`	Another message in the data pad states that a large combat and logistics fleet of new warships and technology is en route. Take off and wait for them in-system.`
+				launch
+	npc accompany
+		government Republic
+		personality secretive
+		fleet "Mod Republic Logistics" 5
+		fleet "Mod Large Republic" 5
+		fleet "Mod Small Republic" 8
+		fleet "EA LoB Republic" 3
+		fleet "Large Syndicate" 5
+		fleet "Large Militia" 3
+		fleet "Large Southern Merchants" 3
+		on encounter
+			conversation
+				`A huge fleet jumps into the system, with a large number of ships you don't recognize. It is no safe to land.`
+	on complete
+		event "EA Republic Endgame Upgrade"
+		event "EA Upgrade Republic Fleets"
+		event "EA Upgrade FW Fleets"
+		payment 10000000
+		conversation
+			`The Logistics fleet bears a huge number of upgrades to your Combat Group, including Laser systems and a host of new ships. Additionally, they set up an outfitter and shipyard on-world so that ships do not have to travel out of the void. You were the last area to get it basically, so other fleets and outfitters and ships are available as well. Refit, and go to the spaceport when you are ready to lead your Combat Group into battle for the Han system.`
+			
 # 6.3.3 Invasion Combat Group jumps into Han reinforced with new navy systems including laser-equipped variants of all of the ships. At the same time, 33rd Combat Group attacks Alniyat at the same time, cutting off major interference.
 # Capture Han and Alniyat when you land successfully
 
