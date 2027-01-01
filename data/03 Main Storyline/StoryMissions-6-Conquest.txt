@@ -171,13 +171,19 @@ mission `Endgame Alpha 6.1.3`
 					to display
 						not "ea 6.1.3 choices - armor"
 				`	(Head back to the Mining Coordination Center.)`
-			`	you make it back woohoo` 
-			`	but you didn't do your job bruh.`
-				to display
-					or
-						not "ea 6.1.3 choices - troops"
-						not "ea 6.1.3 choices - camp"
-						not "ea 6.1.3 choices - armor"
+					to display
+						has "ea 6.1.3 choices - troops"
+						has "ea 6.1.3 choices - camp"
+						has "ea 6.1.3 choices - armor"
+					goto actualreturn				
+				`	(Head back to the Mining Coordination Center.)`
+					to display
+						or
+							not "ea 6.1.3 choices - troops"
+							not "ea 6.1.3 choices - camp"
+							not "ea 6.1.3 choices - armor"
+					goto returnnotdone
+				
 			
 			label troops
 			`	You send your little group of ships speeding north to the troop concentration. Your equipment indicates that there are a few hundred organic heat sources ahead, some hidden behind rocks, others standing in the open.`
@@ -203,30 +209,59 @@ mission `Endgame Alpha 6.1.3`
 					goto getout
 				`	"Fire at will if you can get a read on the cold spots."`
 			`	A series of various affirmatives come over the radio, and then the world outside lights up. All around your ship are hazy flashes of light and silhouettes of ships. You join in with your own ship and the barrage continues until every inch of the surface below you has been hit. All the energy being deposited below you drives turbulent updrafts that rock your ship violently. You increase your speed to escape the currents, and your ship's buffeting smooths out. After a few minutes of flight through thinning dust, the world is abruptly bright again.`
-			`	A few of your ships exit alongside you, others are still working their way through the dust, and more are visible breaking out at different places. You rotate your ship to point your full sensor suite back into the cloud. They show you that your work here is finished, but their are still more hostiles elsewhere. The dust plume, redoubled by your new firing, is now large enough to cast a giant shadow over the surrounding region. As it gradually darkens, there is no source of lights at the mining encampment.`
+			`	A few of your ships exit alongside you, others are still working their way through the dust, and more are visible breaking out at different places. You rotate your ship to point your full sensor suite back into the cloud. They show you that your work here is finished, but their are still more hostiles elsewhere. The dust plume, redoubled by your new firing, is now large enough to cast a giant shadow over the surrounding region. As it gradually darkens the mining encampment, there is no source of lights that would be normal at such a facility.`
 				goto troopsend
 			label getout
 			`	A series of various affirmatives come over the radio, and you throttle up. The energy deposited below you in the initial strikes is now driving turbulent updrafts that rock your ship violently. You increase your speed to escape the currents, and your ship's buffeting smooths out. After a few minutes of flight through thinning dust, the world is abruptly bright again. A few of your ships exit alongside you, others are still working their way through the dust, and more are visible breaking out at different places. You rotate your ship to point your full sensor suite back into the cloud. The results indicate that your work here isn't done.`
-			`	The heated updrafts draw the dust upward, and the resulting winds clear the immediate vicintiy of your target, while clouding the higher layers. The more impatient captains open fire as their sensors can get detailed readings. You join in with your own ship and the barrage continues until every inch of the surface below you has been hit. The dust plume once you are finished is large enough to cast a giant shadow over the surrounding region. As it gradually darkens, there is no source of lights at the mining encampment. Your work here is finished, but their are still more hostiles in the area.`
+			`	The heated updrafts draw the dust upward, and the resulting winds clear the immediate vicintiy of your target, while clouding the higher layers. The more impatient captains open fire as their sensors can get detailed readings. You join in with your own ship and the barrage continues until every inch of the surface below you has been hit. The dust plume once you are finished is large enough to cast a giant shadow over the surrounding region. As it gradually darkens the mining encampment, there is no source of lights that would be normal at such a facility. Your work here is finished, but their are still more hostiles in the area.`
 				goto troopsend
 			label waits
-			
-			label outofdust
+			`	You push your ship into a hover a few thousand feet up. The plume of dust is slow, but moving, and you will be able to wait until it clears.`
+			`	The amount of energy deposited by the brief barrage heats the air at the surface considerably. Turbulent updrafts become visible punching through the crown of the dust plume. The resulting inward blowing winds at the base of the cloud clear the immediate vicintiy of your target, while clouding the higher layers. The more impatient captains open fire as their sensors can get detailed readings. You join in with your own ship and the barrage continues until every inch of the surface below you has been hit. The dust plume once you are finished is large enough to cast a giant shadow over the surrounding region. As it gradually darkens the mining encampment, there is no source of lights that would be normal at such a facility. Your work here is finished, but their are still more hostiles in the area.`
 			label troopsend
 			action
 				set "ea 6.1.3 choices - troops"
 			goto options
+			
+			# Formatting for my sake
 			label camp
 			`	other blah`
+				goto campend
+			label campend
 			action
 				set "ea 6.1.3 choices - camp"
 			goto options
+			
+			# formatting
+			label armor
+			`	yap yap yap`
+				goto armorend
+			label armorend
 			action
 				set "ea 6.1.3 choices - armor"
-			label armor
-			`	another blah`
 			goto options
 			
+			# formatting
+			label returnnotdone
+			`	The dust-covered landing pads of the Mining Coordination Center might have been difficult to find if it weren't for the dozens of ships parked around it, some more damaged than others.`
+			`	You land on the periphery and make your way into the relatively small building, instructing your little fleet to find room wherever they can. You remember in the intelligence bulletins you studied it stretches into a depleted mine deep underground, making it the largest building on Clink. A forward operating base command center has already been assembled inside, and you make your way to the directories. You enter in your direct commander's name, and wait. The large data processing equipment usual at these command centers hasn't been brought online yet, so the search takes over five seconds. His last known location pops up on screen, with the status message that he has not yet returned from his assigned combat area. Browsing through the list of officers who you might be able to reach for instructions, you see that most of them have not yet returned. As the list slides by under your finger your own name appears. Its status message, in aggressive red, informs you that this captain has returned to base, but not yet finished eliminating hostiles in their assigned area. You should probably fix that.`
+			choice
+				`	(Return to the assigned combat area and complete your mission.)`
+					goto backtochoicesloser
+			label backtochoicesloser
+			action
+				set "ea 6.1.3 tried to quit"
+			goto options
+			
+			label actualreturn
+			`	The dust-covered landing pads of the Mining Coordination Center might have been difficult to find if it weren't for the dozens of ships parked around it, some more damaged than others.`
+				to display
+					not "ea 6.1.3 tried to quit"
+			`	You land on the periphery and make your way into the relatively small building, instructing your little fleet to find room wherever they can. You remember in the intelligence bulletins you studied it stretches into a depleted mine deep underground, making it the largest building on Clink. A forward operating base command center has already been assembled inside, and you make your way to the directories. You enter in your direct commander's name, and wait. The large data processing equipment usual at these command centers hasn't been brought online yet, so the search takes over five seconds. His last known location pops up on screen, with the status message that he has returned from his assigned combat area. His ship is located near by where you parked your own.`
+			choice
+				`	(Go to your commander's ship.)`
+				`	(Keep scrolling the list.)`
+			`	The cards of names and statuses seem endless, especially because you have to wait every fifth to tenth card for it to load more. Suddenly your own name loads onto one of the cards. Its status reads "Location: MCC. Status: Mission Area Clear. Orders: Transit to Deep to participate in planning."`
 			`- anyways go to Deep to participate in briefings and planning.`
 				accept
 	on complete
