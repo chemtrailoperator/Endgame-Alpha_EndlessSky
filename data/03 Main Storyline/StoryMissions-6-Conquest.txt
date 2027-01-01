@@ -765,7 +765,24 @@ mission `Endgame Alpha 6.3.2`
 		payment 10000000
 		conversation
 			`The Logistics fleet bears a huge number of upgrades to your Combat Group, including Laser systems and a host of new ships. Additionally, they set up an outfitter and shipyard on-world so that ships do not have to travel out of the void. You were the last area to get it basically, so other fleets and outfitters and ships are available as well. Refit, and go to the spaceport when you are ready to lead your Combat Group into battle for the Han system.`
-			
+
+# M6.3.1 Creates Combat Group that follow you around.
+mission `Endgame Alpha M6.3.1`
+	invisible
+	to offer
+		has "Endgame Alpha 6.3.2: done"
+	source Lichen
+	to complete
+		never
+	npc
+		government "17th Combat Group"
+		personality escort unconstrained heroic opportunistic
+		fleet "EA LoB Republic" 4
+		fleet "Mod Small Republic" 6
+		fleet "Large Militia" 3
+		fleet "Small Militia" 5
+		fleet "Large Independent" 3
+		
 # 6.3.3 Invasion Combat Group jumps into Han reinforced with new navy systems including laser-equipped variants of all of the ships. At the same time, 33rd Combat Group attacks Alniyat at the same time, cutting off major interference.
 # Capture Han and Alniyat when you land successfully
 mission `Endgame Alpha 6.3.3`
@@ -773,8 +790,58 @@ mission `Endgame Alpha 6.3.3`
 	priority
 	name `Attack Han`
 	description `Liberate Darkstone in the Han system from Alpha control.`
+	source Lichen
+	destination Darkstone
+	to offer
+		has "Endgame Alpha 6.3.2: done"
+	on offer
+		event "EA Battlezone Han"
+		event "EA Battlezone Alniyat"
+		conversation
+			`Your entire combat group has re-armed with heavily upgunned ships, and the new laser weapon systems. Direct 17CG to attack Han now. At the same time, 33CG will attack the Alniyat system.`
+				accept
+	on complete
+		event "EA Conquest Han"
+		event "EA Conquest Alniyat"
+	npc
+		government "Alpha"
+		personality daring ramming vindictive staying
+		fleet "Large Independent" 3
+		fleet "Large CCOR Alpha" 3
+		fleet "Large Militia" 3
+		system Alniyat
+	npc
+		government "33rd Combat Group"
+		personality heroic staying
+		fleet "EA LoB Republic" 4
+		fleet "Large Militia" 4
+		fleet "Large Independent" 3
+		system Alniyat
+	# npc
+		# government "17th Combat Group"
+		# personality heroic launching escort
+		# fleet "EA LoB Republic" 3
+		# fleet "Mod Small Republic" 2
+		# fleet "Mod Large Republic" 2
+		# fleet "Large Militia" 3
+		# fleet "Small Militia" 3
+		# fleet "Large Independent" 2
+	npc kill
+		government "Alpha"
+		personality daring ramming vindictive marked staying
+		system Han
+		fleet "Large CCOR Alpha" 5
+		fleet "Large Independent Alpha" 5
+		fleet "Large FW Alpha" 2
+		fleet "Pirate Raid Alpha" 6
+		on destroy
+			dialog `All Alpha ships are destroyed. It is safe to land on Darkstone.`
+		
 # 6.3.4 Move 17th Combat Group to Alniyat to meet up with 33rd
-
+mission `Endgame Alpha 6.3.4`
+	landing
+	name `Unit Transfer`
+	
 # 6.3.5 Decide which Combat Group attacks Graffias and Antares. 17th will attack based on decision, 33rd will attack the other one. Record decision for wrap-up diplomacy missions (mark target system, fail 6.3.5 when battle is complete)
 
 # 6.3.6A.1 After landing on Graffias, you find that the Alphas did not have a very strong presence in the system itself, but were heavily dug-in on the surface. Some of the Combat Group stays behind to maintain security, and you are requested to command part of a detachment returning to republic space to bring supplies to Graffias. Include escape ships and heavy auxiliaries. Destination Alioth because the supplies will meet you halfway. 
