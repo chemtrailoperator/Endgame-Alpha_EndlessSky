@@ -818,7 +818,7 @@ mission `Endgame Alpha 6.3.2`
 		conversation
 			`The Logistics fleet bears a huge number of upgrades to your Combat Group, including Laser systems and a host of new ships. Additionally, they set up an outfitter and shipyard on-world so that ships do not have to travel out of the void. You were the last area to get it basically, so other fleets and outfitters and ships are available as well. Refit, and go to the spaceport when you are ready to lead your Combat Group into battle for the Han system.`
 
-# M6.3.1 Creates Combat Group that follow you around.
+# M6.3.1 Creates Combat Group that follows you around.
 mission `Endgame Alpha M6.3.1`
 	invisible
 	to offer
@@ -831,9 +831,9 @@ mission `Endgame Alpha M6.3.1`
 		personality escort unconstrained heroic opportunistic
 		fleet "EA LoB Republic" 4
 		fleet "Mod Small Republic" 6
-		fleet "Large Militia" 3
-		fleet "Small Militia" 5
-		fleet "Large Independent" 3
+		fleet "Large Militia" 5
+		fleet "Small Militia" 6
+		fleet "Large Independent" 4
 		
 # 6.3.3 Invasion Combat Group jumps into Han reinforced with new navy systems including laser-equipped variants of all of the ships. At the same time, 33rd Combat Group attacks Alniyat at the same time, cutting off major interference.
 # Capture Han and Alniyat when you land successfully
@@ -888,14 +888,113 @@ mission `Endgame Alpha 6.3.3`
 		fleet "Pirate Raid Alpha" 6
 		on destroy
 			dialog `All Alpha ships are destroyed. It is safe to land on Darkstone.`
-		
+	on enter
+		conversation
+			`As you take off, every ship in the group hails your on-board computer, logging their presence. You now have control over the entire Combat Group.`
+			
 # 6.3.4 Move 17th Combat Group to Alniyat to meet up with 33rd
 mission `Endgame Alpha 6.3.4`
 	landing
 	name `Unit Transfer`
+	description `Travel to Twinstar in the Alniyat system to act alongside 33CG.`
+	source Darkstone
+	destination Twinstar
+	to offer
+		has "Endgame Alpha 6.3.3: done"
+	on offer
+		conversation
+			`Darkstone still looks as dreary and sad as usual, but life is showing across the surface as people begin resuming actionable if not normal lives.`
+			`Shortly after 17CG finishes landing and shutting down, a courier jumps from Alniyat and informs you that Alniyat has been retaken by 33CG and AJTF Command has decided to build up forces on Alniyat, and is requesting all available combat groups to follow there.`
+				accept
+	on complete
+		conversation
+			`With 17CG and most of 33CG on world, the spaceport is packed with warships and people, most of whom are re-arming and repairing for upcoming battle. The morale is high, and most of the people seem confident in the Combat Groups' power.`
+			`Your now habitual check of the information systems show that all Combat Group and Unit commanders are requested to attending a strategy meeting in the spaceport, happening today.`
+	
 	
 # 6.3.5 Decide which Combat Group attacks Graffias and Antares. 17th will attack based on decision, 33rd will attack the other one. Record decision for wrap-up diplomacy missions (mark target system, fail 6.3.5 when battle is complete)
+mission `Endgame Alpha 6.3.5`
+	priority
+	name `Prepare Combat Group`
+	description `Return in one week to Alniyat, ready for battle.`
+	source Alniyat
+	destination Alniyat
+	to offer
+		has "Endgame Alpha 6.3.4: done"
+	to complete
+		never
+	on offer
+		event `EA 6.3.5 Break Timer` 7
+		conversation
+			`At the strategy meeting, you see that in addition to 17CG and 33CG, there is also several logistics and support groups.`
+			`Introductions and status reports pass quickly, and you turn to the main business of the meeting, first that the goal is to push to Pherkad quickly, but not before cleaning up Graffias and Antares to prevent further breakout. Part of the issue is that 17CG and 33CG will both be used heavily in the upcoming pushes, and the will no longer be able to secure the captured area, and it will be handed over to a support group, which would not have the main combat capability to contain a major incursion.`
+			`It is eventually decided that one Combat Group will each attack one system, and the 33rd Group commander defers the decision of which to you.`
+			choice
+				`	Attack Graffias`
+					goto graffias
+				`	Attack Antares`
+					goto antares
+			label graffias
+			action
+				set `EA run 6.3.6A`
+			goto end
+			label antares
+			action
+				set `EA run 6.3.6B`
+			goto end
+			label end
+			`You are given a week to refit your combat group.`
+				accept
 
+# 6.3.6A Jump towards Graffias and attack it
+mission `Endgame Alpha 6.3.6A`
+	landing
+	infiltrating
+	name `Attack Graffias`
+	description `Defeat all Alphas in the Graffias system.`
+	source Twinstar
+	destination Poisonwood
+	to offer
+		has "EA run 6.3.6A"
+		has "event: EA 6.3.5 Break Timer"
+	on offer
+		fail "Endgame Alpha 6.3.5"
+		event "EA Battlezone Antares"
+		event "EA Battlezone Graffias"
+		conversation
+			`With your combat group refitted, you are ready to attack Graffias. At the same time, the 33rd Combat Group will attack Antares.`
+				launch
+	npc kill
+		government "Alpha"
+		personality vindictive ramming daring target staying
+		fleet "Large Syndicate Alpha" 5
+		fleet "Large Southern Pirates Alpha" 6
+		fleet "Large Independent Alpha" 5
+		fleet "Large CCOR Alpha" 4
+		system Graffias
+		on destroy
+			dialog `All Alpha assets in this system have been destroyed. It is safe to land on Poisonwood.`
+	npc
+		government "Alpha"
+		personality vindictive ramming daring staying
+		fleet "Large Syndicate Alpha" 5
+		fleet "Large Southern Pirates Alpha" 6
+		fleet "Large Independent Alpha" 5
+		fleet "Large CCOR Alpha" 4
+		system Antares
+		on destroy
+			dialog `What are you even doing in Antares?`
+	npc
+		government "33rd Combat Group"
+		personality heroic staying
+		fleet "EA LoB Republic" 8
+		system Antares
+		on encounter
+			dialog `Go back to Graffias!`
+	on complete
+		event `EA Conquest Graffias`
+		payment 10000000
+		
 # 6.3.6A.1 After landing on Graffias, you find that the Alphas did not have a very strong presence in the system itself, but were heavily dug-in on the surface. Some of the Combat Group stays behind to maintain security, and you are requested to command part of a detachment returning to republic space to bring supplies to Graffias. Include escape ships and heavy auxiliaries. Destination Alioth because the supplies will meet you halfway. 
 
 # 6.3.6A.2 Return to Graffias with supplies

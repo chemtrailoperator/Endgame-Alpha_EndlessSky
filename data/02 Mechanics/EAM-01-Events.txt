@@ -67,6 +67,8 @@ event "EA repaint navy"
 		swizzle 0
 		
 # Mission and Storyline Mechanics \fold
+event `EA 6.3.5 Break Timer`
+
 event `EA 6.2A.2 Break Timer`
 
 event `EA 6.2 Trigger Deadline`
