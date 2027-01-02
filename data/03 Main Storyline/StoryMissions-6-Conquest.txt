@@ -258,12 +258,20 @@ mission `Endgame Alpha 6.1.3`
 			`	The dust-covered landing pads of the Mining Coordination Center might have been difficult to find if it weren't for the dozens of ships parked around it, some more damaged than others.`
 				to display
 					not "ea 6.1.3 tried to quit"
-			`	You land on the periphery and make your way into the relatively small building, instructing your little fleet to find room wherever they can. You remember in the intelligence bulletins you studied it stretches into a depleted mine deep underground, making it the largest building on Clink. A forward operating base command center has already been assembled inside, and you make your way to the directories. You enter in your direct commander's name, and wait. The large data processing equipment usual at these command centers hasn't been brought online yet, so the search takes over five seconds. His last known location pops up on screen, with the status message that he has returned from his assigned combat area. His ship is located near by where you parked your own.`
+			`	You land on the periphery and make your way into the relatively small building, instructing your little fleet to find room wherever they can. You remember in the intelligence bulletins you studied it stretches into a depleted mine deep underground, making it the largest building on Clink. A forward operating base command center has already been assembled inside, and you make your way to the directories. You enter in your direct commander's name, and wait. The large data processing equipment usual at these command centers hasn't been brought online yet, so the search takes over five seconds. His last known location pops up on screen, with the status message that he has returned from his assigned combat area. His ship is located near where you parked your own.`
+				to display
+					not "ea 6.1.3 tried to quit"
+			`	The There are now many more ships surrounding the MCC, and you have to squeeze in at the periphery to avoid an arduous walk.`
+				to display
+					has "ea 6.1.3 tried to quit"
+			`	After landing you make your way back into the building at the top of the mine, instructing your little fleet to find room wherever they can. You make your way to the directories again and enter your commander's name. By now some of the computers brought in after the facility was secured have been brought online, so it doesn't take nearly as long. His last known location pops up on screen, with the status message that he has returned from his assigned combat area. His ship is located near where you parked your own.`
+				to display
+					has "ea 6.1.3 tried to quit"
 			choice
 				`	(Go to your commander's ship.)`
 					goto commship
 				`	(Keep scrolling the list.)`
-			`	The cards of names and statuses seem endless, especially because you have to wait every fifth to tenth card for it to load more. Suddenly your own name loads onto one of the cards. Its status reads "Location: MCC. Status: Mission Area Clear. Orders: Transit to Deep to participate in planning."`
+			`	The cards of names and statuses seem endless, especially because you still have to wait every fifth to tenth card for it to load more. Suddenly your own name loads onto one of the cards. Its status reads "Location: MCC. Status: Mission Area Clear. Orders: Transit to Deep to participate in planning."`
 			`	Apparently you don't need to find your commander for orders.`
 				accept
 			
