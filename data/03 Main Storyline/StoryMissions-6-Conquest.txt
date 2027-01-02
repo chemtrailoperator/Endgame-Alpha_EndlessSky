@@ -235,7 +235,7 @@ mission `Endgame Alpha 6.1.3`
 			
 			# formatting
 			label armor
-			`	You turn your ship east, searching for the ground vehicles. Given their somewhat outdated nature and your history of fighting against the Navy, you've never actually engaged organized armor. The vehicles on your scanners aren't true armor, they seem to be just ore haulers with hurried armor welded onto vulnerable areas. `
+			`	You turn your ship east, searching for the ground vehicles. Given their somewhat outdated nature and your history of fighting against the Navy, you've never actually engaged organized armor. The vehicles on your scanners aren't true armor, they seem to be just ore haulers with hurried armor welded onto vulnerable areas. Unfortunately, the Alphas also contrived to mount turrets as well. Blasters seem to be all they can wield, but they carry a surprising number of them.`
 				goto armorend
 			label armorend
 			action
