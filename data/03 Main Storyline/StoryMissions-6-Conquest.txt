@@ -920,7 +920,7 @@ mission `Endgame Alpha 6.3.5`
 		conversation
 			`At the strategy meeting, you see that in addition to 17CG and 33CG, there is also several logistics and support groups.`
 			`Introductions and status reports pass quickly, and you turn to the main business of the meeting, first that the goal is to push to Pherkad quickly, but not before cleaning up Graffias and Antares to prevent further breakout. Part of the issue is that 17CG and 33CG will both be used heavily in the upcoming pushes, and the will no longer be able to secure the captured area, and it will be handed over to a support group, which would not have the main combat capability to contain a major incursion.`
-			`It is eventually decided that one Combat Group will each attack one system, and the 33rd Group comander defers the decision of which to you.`
+			`It is eventually decided that one Combat Group will each attack one system, and the 33rd Group commander defers the decision of which to you.`
 			choice
 				`	Attack Graffias`
 					goto graffias
